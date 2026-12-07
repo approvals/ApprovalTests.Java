@@ -1,4 +1,4 @@
-[![Format and Update markdown snippets](https://github.com/approvals/ApprovalTests.Java/actions/workflows/formatAndUpdateMarkdown.yml/badge.svg)](https://github.com/approvals/ApprovalTests.Java/actions/workflows/formatAndUpdateMarkdown.yml)
+[![Tidy code](https://github.com/approvals/ApprovalTests.Java/actions/workflows/tidy-code.yml/badge.svg)](https://github.com/approvals/ApprovalTests.Java/actions/workflows/tidy-code.yml)
 [![Run tests](https://github.com/approvals/ApprovalTests.Java/actions/workflows/test.yml/badge.svg)](https://github.com/approvals/ApprovalTests.Java/actions/workflows/test.yml)
 [![Maven Central](https://img.shields.io/maven-central/v/com.approvaltests/approvaltests)](https://central.sonatype.com/artifact/com.approvaltests/approvaltests)
 [![Discord](https://img.shields.io/discord/1349240939406819409?logo=discord)](https://discord.gg/XDrgy6x6Se)

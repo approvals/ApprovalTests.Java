@@ -1,4 +1,4 @@
-name: Format and Update markdown snippets
+name: Tidy code
 
 on:
   push:
@@ -11,19 +11,16 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  update-markdown-snippets:
+  tidy-code:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
       - uses: jdx/mise-action@v5.5.0
-      - name: Add missing @Override annotations (Error Prone)
-        run: mvn -B -P errorprone-fix -DskipTests clean test-compile
-      - run: ./format_code.sh
-      - run: ./run_markdown_templates.sh
+      - run: ./tidy_code.sh
       - name: Git Commit and Push
         uses: github-actions-x/commit@v2.9
         with:
-          commit-message: ". d reformatted code and updated markdown snippets"
+          commit-message: ". d tidy code"
           rebase: 'true'
           github-token: ${{ secrets.GITHUB_TOKEN }}
           push-branch: 'master'

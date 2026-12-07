@@ -11,5 +11,6 @@
 # To update:
 #   dotnet tool update  -g MarkdownSnippets.Tool
 
-dotnet tool update  -g MarkdownSnippets.Tool
-mdsnippets
+set -euo pipefail
+
+mise task run run_markdown_templates
