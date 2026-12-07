@@ -2,7 +2,7 @@ package org.approvaltests.machine_specific_tests;
 
 import com.spun.util.SystemUtils;
 import com.spun.util.logger.SimpleLogger;
-import org.approvaltests.Approvals;
+
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.TestInfo;
 

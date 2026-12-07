@@ -1,11 +1,10 @@
 package org.approvaltests.integrations.junit5;
 
-import com.spun.util.logger.SimpleLogger;
 import org.approvaltests.SafetyCheckBeforeVerify;
 import org.approvaltests.Approvals;
 import org.approvaltests.core.Experimental;
 import org.approvaltests.core.Options;
-import org.junit.jupiter.api.DisplayNameGenerator;
+
 import org.junit.jupiter.api.DynamicTest;
 import org.lambda.actions.Action1;
 

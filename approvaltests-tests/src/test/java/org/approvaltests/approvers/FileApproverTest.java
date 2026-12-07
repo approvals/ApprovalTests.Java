@@ -1,7 +1,7 @@
 package org.approvaltests.approvers;
 
 import com.spun.util.ObjectUtils;
-import com.spun.util.QuietAutoCloseable;
+
 import com.spun.util.io.FileUtils;
 import com.spun.util.tests.StackTraceReflectionResult;
 import com.spun.util.tests.TestUtils;

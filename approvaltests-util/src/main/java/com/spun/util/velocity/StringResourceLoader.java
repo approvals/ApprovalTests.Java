@@ -1,5 +1,4 @@
 package com.spun.util.velocity;
-
 /*
  * Copyright 2001-2002,2004 The Apache Software Foundation.
  *
@@ -15,13 +14,11 @@ package com.spun.util.velocity;
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-import com.spun.util.StringUtils;
-import org.apache.velocity.exception.ResourceNotFoundException;
+
 import org.apache.velocity.runtime.resource.Resource;
 import org.apache.velocity.runtime.resource.loader.ResourceLoader;
 import org.apache.velocity.util.ExtProperties;
 
-import java.io.InputStream;
 import java.io.Reader;
 import java.io.StringReader;
 

@@ -1,8 +1,6 @@
 package com.spun.util.io;
 
 import com.spun.util.ObjectUtils;
-import com.spun.util.logger.Markers;
-import com.spun.util.logger.SimpleLogger;
 
 import java.io.InputStream;
 import java.net.HttpURLConnection;

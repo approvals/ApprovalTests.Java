@@ -1,6 +1,5 @@
 package org.approvaltests.reporters;
 
-import com.spun.util.ObjectUtils;
 import com.spun.util.logger.SimpleLogger;
 import org.approvaltests.core.ApprovalFailureReporter;
 

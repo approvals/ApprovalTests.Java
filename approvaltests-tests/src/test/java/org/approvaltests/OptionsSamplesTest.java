@@ -1,7 +1,7 @@
 package org.approvaltests;
 
 import org.approvaltests.core.Options;
-import org.approvaltests.reporters.QuietReporter;
+
 import org.approvaltests.reporters.ReportNothing;
 import org.approvaltests.scrubbers.GuidScrubber;
 import org.junit.jupiter.api.Test;

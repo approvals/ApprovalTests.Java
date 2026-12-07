@@ -2,7 +2,6 @@ package com.spun.util;
 
 import org.lambda.functions.Function1;
 import org.lambda.query.Query;
-import org.lambda.query.Queryable;
 
 import java.io.ByteArrayInputStream;
 import java.io.InputStream;

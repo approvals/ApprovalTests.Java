@@ -11,8 +11,6 @@ import org.junit.jupiter.api.Test;
 import com.fasterxml.jackson.annotation.JsonIgnore;
 import com.fasterxml.jackson.annotation.JsonInclude;
 
-import tools.jackson.databind.SerializationFeature;
-
 class JsonJackson3ApprovalsTest
 {
   @Test

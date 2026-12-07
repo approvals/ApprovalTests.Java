@@ -6,8 +6,6 @@ import org.approvaltests.utils.parseinput.ParseInput;
 import org.junit.jupiter.api.Test;
 import org.lambda.query.Queryable;
 
-import static java.lang.Integer.parseInt;
-
 public class Parse1InputTest
 {
   @Test
