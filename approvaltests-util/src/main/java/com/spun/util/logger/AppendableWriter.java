@@ -12,20 +12,24 @@ public class AppendableWriter extends Writer
     this.appendable = appendable;
   }
 
+  @Override
   public void write(char[] chars, int offset, int length)
   {
     ObjectUtils.throwAsError(() -> appendable.append(new String(chars), offset, offset + length));
   }
 
+  @Override
   public void write(int i)
   {
     ObjectUtils.throwAsError(() -> appendable.append((char) i));
   }
 
+  @Override
   public void flush()
   {
   }
 
+  @Override
   public void close()
   {
   }

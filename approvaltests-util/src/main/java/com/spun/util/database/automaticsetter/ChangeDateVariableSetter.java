@@ -13,6 +13,7 @@ public class ChangeDateVariableSetter implements AutomaticVariableSetter
   {
   }
 
+  @Override
   public void setFor(DatabaseObject forObject, int atStage, Statement stmt)
   {
     if (atStage == AutomaticVariableSetter.UPDATE)

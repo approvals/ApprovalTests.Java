@@ -103,6 +103,7 @@ public class GifSequenceWriter implements AutoCloseable
         () -> gifWriter.writeToSequence(new IIOImage(img, null, getMetadata(timeBetweenFrames)), imageWriteParam));
   }
 
+  @Override
   public void close()
   {
     ObjectUtils.throwAsError(() -> gifWriter.endWriteSequence());

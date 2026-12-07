@@ -144,6 +144,7 @@ public class LapTimer
     return new DateDifference(getTotalTime());
   }
 
+  @Override
   public String toString()
   {
     String value = String.format(

@@ -73,6 +73,7 @@ public class TemplateError implements ContextAware
     return cause;
   }
 
+  @Override
   public void setupContext(Context context)
   {
     context.put("error", this);

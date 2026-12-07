@@ -12,6 +12,7 @@ public class SimpleQueryWriter implements SQLQueryWriter
     this.databaseType = databaseType;
   }
 
+  @Override
   public String toString(SQLQuery query)
   {
     StringBuffer sql = new StringBuffer("SELECT ");

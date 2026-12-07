@@ -15,6 +15,7 @@ public class CircularRedundancyError extends Error
     this.xmlState = xmlState;
   }
 
+  @Override
   public String getMessage()
   {
     return "Circular Redundancy occurred while saving :" + ObjectUtils.getClassName(source) + "\n" + "cause by :"

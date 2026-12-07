@@ -21,6 +21,7 @@ public class FileLocator implements ResourceLocator
     this.failOnNotFound = failOnNotFound;
   }
 
+  @Override
   public String getLocation(String fileName)
   {
     String absolutePath = paths.get(fileName);

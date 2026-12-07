@@ -12,16 +12,19 @@ public class MockRandom extends Random
     this.returnValue = returnValue;
   }
 
+  @Override
   protected int next(int arg0)
   {
     return returnValue[counter++ % returnValue.length];
   }
 
+  @Override
   public int nextInt()
   {
     return next(0);
   }
 
+  @Override
   public int nextInt(int arg0)
   {
     return next(arg0);

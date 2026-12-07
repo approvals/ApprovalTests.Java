@@ -26,6 +26,7 @@ public interface ContextAware
       add.put(key, object);
     }
 
+    @Override
     public void setupContext(Context context)
     {
       for (Entry<String, Object> entry : add.entrySet())

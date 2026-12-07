@@ -20,6 +20,7 @@ public class SshDatabaseWrapper implements DatabaseConfigurationWrapper
   {
     DatabaseConfiguration.registerWrapper(SSH, new SshDatabaseWrapper());
   }
+  @Override
   public synchronized Connection makeConnection(String database, DatabaseConfiguration originalConfiguration)
   {
     int port = counter++;

@@ -143,6 +143,7 @@ public class SQLQuery
     where = joinWithAnd ? SQLWhere.joinByAnd(where, part) : SQLWhere.joinByOr(where, part);
   }
 
+  @Override
   public String toString()
   {
     return toString(DatabaseUtils.SQLSERVER);

@@ -42,11 +42,13 @@ public class StringResourceLoader extends ResourceLoader
     return new StringReader(source);
   }
 
+  @Override
   public boolean isSourceModified(Resource resource)
   {
     return true;
   }
 
+  @Override
   public long getLastModified(Resource resource)
   {
     return 0;

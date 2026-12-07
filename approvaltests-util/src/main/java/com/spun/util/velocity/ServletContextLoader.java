@@ -26,6 +26,7 @@ public class ServletContextLoader extends ResourceLoader
    * @param configuration the {@link ExtProperties} associated with
    *        this resource loader.
    */
+  @Override
   public void init(ExtProperties configuration)
   {
     paths = configuration.getStringArray("path");
@@ -83,6 +84,7 @@ public class ServletContextLoader extends ResourceLoader
   /**
    * Defaults to return false.
    */
+  @Override
   public boolean isSourceModified(Resource resource)
   {
     return false;
@@ -91,6 +93,7 @@ public class ServletContextLoader extends ResourceLoader
   /**
    * Defaults to return 0
    */
+  @Override
   public long getLastModified(Resource resource)
   {
     return 0;

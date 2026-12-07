@@ -19,6 +19,7 @@ public class XmlMapExtractor implements XmlExtractor
     this(ClassUtils.create(clazz).getXmlMap(), clazz);
   }
 
+  @Override
   public Object extractObjectForNode(Node node)
   {
     try
@@ -33,6 +34,7 @@ public class XmlMapExtractor implements XmlExtractor
     }
   }
 
+  @Override
   public String toString()
   {
     return ClassUtils.getClassName(clazz) + ".extractor";

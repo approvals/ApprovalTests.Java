@@ -21,6 +21,7 @@ public class SearchingFileFilter implements FilenameFilter
     this.matches = m;
   }
 
+  @Override
   public boolean accept(File dir, String name)
   {
     boolean directory = new File(dir, name).isDirectory();

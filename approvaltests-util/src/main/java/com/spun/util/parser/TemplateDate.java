@@ -176,6 +176,7 @@ public class TemplateDate
     return DateUtils.isToday(getDate(false));
   }
 
+  @Override
   public String toString()
   {
     return this.getDate("", "");

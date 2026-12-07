@@ -26,6 +26,7 @@ public class DualOutputStream extends OutputStream
     }
   }
 
+  @Override
   public void write(int b)
   {
     try
@@ -39,6 +40,7 @@ public class DualOutputStream extends OutputStream
     display.write(b);
   }
 
+  @Override
   public void write(byte[] b)
   {
     try
@@ -53,6 +55,7 @@ public class DualOutputStream extends OutputStream
     flush();
   }
 
+  @Override
   public void write(byte[] b, int off, int len)
   {
     try
@@ -66,6 +69,7 @@ public class DualOutputStream extends OutputStream
     display.write(b, off, len);
   }
 
+  @Override
   public void flush()
   {
     try
@@ -79,6 +83,7 @@ public class DualOutputStream extends OutputStream
     display.flush();
   }
 
+  @Override
   public void close()
   {
     try

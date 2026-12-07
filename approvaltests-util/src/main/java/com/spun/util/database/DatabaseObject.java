@@ -23,6 +23,7 @@ public interface DatabaseObject
   public static class FilterNew implements com.spun.util.filters.Filter<DatabaseObject>
   {
     public static FilterNew INSTANCE = new FilterNew();
+    @Override
     public boolean isExtracted(DatabaseObject object) throws IllegalArgumentException
     {
       if (!(object instanceof DatabaseObject))

@@ -23,6 +23,7 @@ public class SQLInformationException extends RuntimeException
     return query;
   }
 
+  @Override
   public String getMessage()
   {
     return "The SQL :'" + query + "'\n" + "caused the exception :'" + exception.getMessage() + "'\n"

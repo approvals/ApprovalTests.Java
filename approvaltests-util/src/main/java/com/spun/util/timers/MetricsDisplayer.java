@@ -26,6 +26,7 @@ public class MetricsDisplayer implements ContextAware
     return stats;
   }
 
+  @Override
   public void setupContext(Context context)
   {
     context.put("stats", stats);

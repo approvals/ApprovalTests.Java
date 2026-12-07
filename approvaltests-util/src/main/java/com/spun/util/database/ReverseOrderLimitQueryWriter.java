@@ -25,6 +25,7 @@ public class ReverseOrderLimitQueryWriter implements SQLQueryWriter
     this.databaseType = databaseType;
   }
 
+  @Override
   public String toString(SQLQuery query)
   {
     assertQueryValid(query);

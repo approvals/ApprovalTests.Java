@@ -16,6 +16,7 @@ public class PokemonLoader implements ExecutableCommand
   /* (non-Javadoc)
    * @see org.approvaltests.tests.ExecutableQuery#getQuery()
    */
+  @Override
   public String getCommand()
   {
     return PATH + "ability/" + ability;
@@ -24,6 +25,7 @@ public class PokemonLoader implements ExecutableCommand
   /* (non-Javadoc)
    * @see org.approvaltests.tests.ExecutableQuery#executeQuery(java.lang.String)
    */
+  @Override
   public String executeCommand(String command)
   {
     return JsonUtils.prettyPrint(NetUtils.readWebpage(command));

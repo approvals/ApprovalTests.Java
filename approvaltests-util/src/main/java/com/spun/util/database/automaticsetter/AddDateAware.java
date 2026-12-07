@@ -19,6 +19,7 @@ public interface AddDateAware
       this.date = date;
     }
 
+    @Override
     public boolean isExtracted(AddDateAware object) throws IllegalArgumentException
     {
       ObjectUtils.assertInstance(AddDateAware.class, object);

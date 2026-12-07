@@ -258,6 +258,7 @@ public enum Country {
     this.altText = altText;
   }
 
+  @Override
   public String toString()
   {
     return altText == null ? super.toString() : altText;

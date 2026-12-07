@@ -13,6 +13,7 @@ public class AddDateVariableSetter implements AutomaticVariableSetter
   {
   }
 
+  @Override
   public void setFor(DatabaseObject forObject, int atStage, Statement stmt)
   {
     AddDateAware addDate = (AddDateAware) forObject;

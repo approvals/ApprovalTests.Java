@@ -9,6 +9,7 @@ import org.lambda.functions.Function1;
 @Deprecated
 public class Echo1<T> implements Function1<T, T>
 {
+  @Override
   public T call(T i)
   {
     throw new DeprecatedException("a -> a");

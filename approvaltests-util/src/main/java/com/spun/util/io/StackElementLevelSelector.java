@@ -11,6 +11,7 @@ public class StackElementLevelSelector implements StackElementSelector
     this.ignoreLevels = ignoreLevels;
   }
 
+  @Override
   public StackTraceElement selectElement(StackTraceElement[] trace)
   {
     return trace[ignoreLevels + 1];

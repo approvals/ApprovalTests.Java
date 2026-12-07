@@ -37,11 +37,13 @@ public class ValidationError extends RuntimeException
     this.assertions = new HashSet<String>();
   }
 
+  @Override
   public String getMessage()
   {
     return toString();
   }
 
+  @Override
   public String toString()
   {
     return "Validation(s) failed " + errors.keySet().toString() + " - " + errors.values().toString();

@@ -25,6 +25,7 @@ public class SqlConnectionException extends RuntimeException
     this.userName = userName;
   }
 
+  @Override
   public String getMessage()
   {
     return "Problems Connecting to " + url + "\n" + "Message  : " + getCause().getMessage() + "\n" + "protocol  : "

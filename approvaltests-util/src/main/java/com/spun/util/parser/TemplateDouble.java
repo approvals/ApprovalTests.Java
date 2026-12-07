@@ -123,6 +123,7 @@ public class TemplateDouble
     return new TemplateDouble(amount / by);
   }
 
+  @Override
   public String toString()
   {
     return inFormat(

@@ -25,6 +25,7 @@ public class ExecutableQueryFailure implements ApprovalFailureReporter, Approval
     return options.withReporter(executableQueryFailure);
   }
 
+  @Override
   public boolean report(String received, String approved)
   {
     reporter.report(runQueryAndGetPath(received), runQueryAndGetPath(approved));

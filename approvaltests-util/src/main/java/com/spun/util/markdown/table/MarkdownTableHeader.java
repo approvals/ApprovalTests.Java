@@ -36,11 +36,13 @@ public class MarkdownTableHeader implements MarkdownTableElement, Resizable
     return front + dashes + back;
   }
 
+  @Override
   public int getLength()
   {
     return 1;
   }
 
+  @Override
   public void setPadding(int length)
   {
     padUntil = length;

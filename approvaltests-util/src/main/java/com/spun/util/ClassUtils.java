@@ -92,6 +92,7 @@ public class ClassUtils
   {
     return getSourceDirectory(clazz, new Function1<String, String>()
     {
+      @Override
       public String call(String fileName)
       {
         return fileName + ".java";

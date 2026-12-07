@@ -125,6 +125,7 @@ public class DatabaseConfiguration
     return connectionCounter;
   }
 
+  @Override
   public String toString()
   {
     String value = "com.spun.util.DatabaseConfiguration[";

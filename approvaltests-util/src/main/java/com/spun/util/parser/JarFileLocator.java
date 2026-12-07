@@ -11,6 +11,7 @@ public class JarFileLocator implements ResourceLocator
     this.basePath = basePath;
   }
 
+  @Override
   public String getLocation(String fileName)
   {
     String absolutePath = paths.get(fileName);

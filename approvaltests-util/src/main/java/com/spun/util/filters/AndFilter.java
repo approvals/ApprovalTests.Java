@@ -12,6 +12,7 @@ public class AndFilter<T> implements Filter<T>
   {
   }
 
+  @Override
   public boolean isExtracted(Object object)
   {
     throw new DeprecatedException(" a -> filter1 && filter2");

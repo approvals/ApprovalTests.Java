@@ -22,6 +22,7 @@ public class XmlDatabaseMapExtractor implements XmlExtractor
     this.clazz = clazz;
   }
 
+  @Override
   public Object extractObjectForNode(Node node)
   {
     try

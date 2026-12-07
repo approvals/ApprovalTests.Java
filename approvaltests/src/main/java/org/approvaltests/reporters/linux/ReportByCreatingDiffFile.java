@@ -16,6 +16,7 @@ public class ReportByCreatingDiffFile extends GenericDiffReporter
     super(info);
   }
 
+  @Override
   protected void processOutput(String received, Process process)
   {
     String extensionWithDot = FileUtils.getExtensionWithDot(received);

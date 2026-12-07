@@ -13,6 +13,7 @@ public class JavaClassFileFilter implements FileFilter
     this.startsWith = startsWith.replace('.', File.separatorChar);
   }
 
+  @Override
   public boolean accept(File pathname)
   {
     String name = pathname.getName();

@@ -14,6 +14,7 @@ public class EndDateVariableSetter implements AutomaticVariableSetter
   {
   }
 
+  @Override
   public synchronized void setFor(DatabaseObject forObject, int atStage, Statement stmt)
   {
     // Grab a lock

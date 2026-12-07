@@ -145,6 +145,7 @@ public class VelocityParser
   public static class FileParseCall implements ParseCall
   {
     public static FileParseCall INSTANCE = new FileParseCall();
+    @Override
     public String parse(String template, ContextAware process)
     {
       return parseFile(template, process);
@@ -153,6 +154,7 @@ public class VelocityParser
   public static class JarParseCall implements ParseCall
   {
     public static JarParseCall INSTANCE = new JarParseCall();
+    @Override
     public String parse(String template, ContextAware process)
     {
       return parseJar(template, process);
@@ -161,6 +163,7 @@ public class VelocityParser
   public static class Default implements ContextAware
   {
     public static ContextAware INSTANCE = new Default();
+    @Override
     public void setupContext(Context context)
     {
       context.put("commons", ParserCommons.INSTANCE);

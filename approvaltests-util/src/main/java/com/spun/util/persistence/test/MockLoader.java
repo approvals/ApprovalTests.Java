@@ -10,6 +10,7 @@ public class MockLoader<T> implements Loader<T>
     this.item = item;
   }
 
+  @Override
   public T load()
   {
     return item;

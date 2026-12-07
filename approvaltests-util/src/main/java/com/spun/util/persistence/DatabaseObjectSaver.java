@@ -12,6 +12,7 @@ public class DatabaseObjectSaver<T extends DatabaseObject> implements Saver<T>
     this.stmt = stmt;
   }
 
+  @Override
   public DatabaseObject save(DatabaseObject save)
   {
     save.save(stmt);

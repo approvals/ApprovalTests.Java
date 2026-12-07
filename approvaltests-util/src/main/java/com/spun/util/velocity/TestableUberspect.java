@@ -43,6 +43,7 @@ public class TestableUberspect implements Uberspect
    *  called before getting our introspector, as the default
    *  vel introspector depends upon it.;
    */
+  @Override
   public void init()
   {
   }
@@ -52,6 +53,7 @@ public class TestableUberspect implements Uberspect
     beKindToNulls = behavior;
   }
 
+  @Override
   public Iterator<?> getIterator(Object obj, Info i)
   {
     return getStandardIterator(obj, i);
@@ -80,6 +82,7 @@ public class TestableUberspect implements Uberspect
     throw new VelocityParsingError("Could not determine type of iterator in " + "#foreach loop ", i);
   }
 
+  @Override
   public VelMethod getMethod(Object obj, String methodName, Object[] args, Info i)
   {
     if (obj == null)
@@ -113,6 +116,7 @@ public class TestableUberspect implements Uberspect
     return className + "." + methodName + "(" + methodSignature + ") ";
   }
 
+  @Override
   public VelPropertyGet getPropertyGet(Object obj, String identifier, Info i)
   {
     AbstractExecutor executor;
@@ -141,6 +145,7 @@ public class TestableUberspect implements Uberspect
     return className + "." + identifier + " ";
   }
 
+  @Override
   public VelPropertySet getPropertySet(Object obj, String identifier, Object arg, Info i)
   {
     Class<? extends Object> claz = obj.getClass();
@@ -198,16 +203,19 @@ public class TestableUberspect implements Uberspect
       method = m;
     }
 
+    @Override
     public Object invoke(Object o, Object[] params)
     {
       return ObjectUtils.throwAsError(() -> method.invoke(o, params));
     }
 
+    @Override
     public boolean isCacheable()
     {
       return true;
     }
 
+    @Override
     public String getMethodName()
     {
       return method.getName();
@@ -219,6 +227,7 @@ public class TestableUberspect implements Uberspect
       return method;
     }
 
+    @Override
     public Class<?> getReturnType()
     {
       return method.getReturnType();
@@ -232,16 +241,19 @@ public class TestableUberspect implements Uberspect
       ae = exec;
     }
 
+    @Override
     public Object invoke(Object o)
     {
       return ObjectUtils.throwAsError(() -> ae.execute(o));
     }
 
+    @Override
     public boolean isCacheable()
     {
       return true;
     }
 
+    @Override
     public String getMethodName()
     {
       return ae.getMethod().getName();
@@ -262,6 +274,7 @@ public class TestableUberspect implements Uberspect
       putKey = key;
     }
 
+    @Override
     public Object invoke(Object o, Object value)
     {
       ArrayList<Object> al = new ArrayList<Object>();
@@ -277,11 +290,13 @@ public class TestableUberspect implements Uberspect
       return ObjectUtils.throwAsError(() -> vm.invoke(o, al.toArray()));
     }
 
+    @Override
     public boolean isCacheable()
     {
       return true;
     }
 
+    @Override
     public String getMethodName()
     {
       return vm.getMethodName();

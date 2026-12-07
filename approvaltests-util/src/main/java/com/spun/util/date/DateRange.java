@@ -147,6 +147,7 @@ public class DateRange
       this.converter = converter;
     }
 
+    @Override
     public boolean isExtracted(T t) throws IllegalArgumentException
     {
       return range.contains(converter.call(t));
@@ -158,6 +159,7 @@ public class DateRange
   }
   public static class WeekAware implements UnitAware
   {
+    @Override
     public boolean isStart(Calendar end)
     {
       return end.get(Calendar.DAY_OF_WEEK) == Calendar.SUNDAY;
@@ -165,6 +167,7 @@ public class DateRange
   }
   public static class MonthAware implements UnitAware
   {
+    @Override
     public boolean isStart(Calendar end)
     {
       return end.get(Calendar.DAY_OF_MONTH) == 1;
@@ -172,6 +175,7 @@ public class DateRange
   }
   public static class QuarterAware implements UnitAware
   {
+    @Override
     public boolean isStart(Calendar end)
     {
       return end.get(Calendar.DAY_OF_MONTH) == 1 && end.get(Calendar.MONTH) % 3 == 0;

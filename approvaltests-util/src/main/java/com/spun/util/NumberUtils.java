@@ -276,6 +276,7 @@ public class NumberUtils
       this.newPosition = RANDOM.nextInt();
     }
 
+    @Override
     public int compare(Shuffler s1, Shuffler s2)
     {
       return Double.compare(s1.newPosition, (s2).newPosition);

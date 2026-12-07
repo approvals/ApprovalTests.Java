@@ -13,6 +13,7 @@ public class VelocityParsingError extends Error
     this.info = info;
   }
 
+  @Override
   public String getMessage()
   {
     return message + "  " + getInfoText(info);

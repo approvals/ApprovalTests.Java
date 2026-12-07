@@ -60,6 +60,7 @@ public class LapTime
     return array;
   }
 
+  @Override
   public String toString()
   {
     String value = "com.spun.util.timers.LapTime[";

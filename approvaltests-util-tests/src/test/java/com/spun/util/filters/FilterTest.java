@@ -17,6 +17,7 @@ public class FilterTest
   }
   private static class FilterOdd implements Filter<Integer>
   {
+    @Override
     public boolean isExtracted(Integer o) throws IllegalArgumentException
     {
       ObjectUtils.assertInstance(Integer.class, o);

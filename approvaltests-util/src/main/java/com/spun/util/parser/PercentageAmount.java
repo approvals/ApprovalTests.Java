@@ -46,6 +46,7 @@ public class PercentageAmount extends TemplateDouble
     return inFormat(amount * 100, prefix, precision, minimumPrecision, postfix, useGrouping);
   }
 
+  @Override
   public String toString()
   {
     return inDefaultFormat();

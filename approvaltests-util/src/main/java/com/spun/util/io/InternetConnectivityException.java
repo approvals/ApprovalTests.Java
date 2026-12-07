@@ -44,6 +44,7 @@ public class InternetConnectivityException extends Error
     return new InternetConnectivityException("There is no internet connection.");
   }
 
+  @Override
   public String toString()
   {
     return super.toString() + "\n" + (cause == null ? "" : "Causation:  " + cause.toString());

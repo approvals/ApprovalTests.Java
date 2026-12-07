@@ -16,6 +16,7 @@ public class PkeyVariableSetter implements AutomaticVariableSetter
   {
   }
 
+  @Override
   public void setFor(DatabaseObject forObject, int atStage, Statement stmt)
   {
     try

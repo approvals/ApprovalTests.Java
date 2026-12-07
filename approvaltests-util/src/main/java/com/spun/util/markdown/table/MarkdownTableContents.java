@@ -36,11 +36,13 @@ public class MarkdownTableContents implements MarkdownTableElement, Resizable
     return " " + c + " ";
   }
 
+  @Override
   public int getLength()
   {
     return contents.length();
   }
 
+  @Override
   public void setPadding(int length)
   {
     padUntil = length;

@@ -34,6 +34,7 @@ public class BasicExtractor
   }
   private static abstract class ExtractorBase implements XmlExtractor
   {
+    @Override
     public String toString()
     {
       String name = this.getClass().getName();
@@ -48,6 +49,7 @@ public class BasicExtractor
     {
     }
 
+    @Override
     public Object extractObjectForNode(Node node)
     {
       return XMLUtils.extractStringValue(node);
@@ -60,6 +62,7 @@ public class BasicExtractor
     {
     }
 
+    @Override
     public Object extractObjectForNode(Node node)
     {
       return Double.valueOf(XMLUtils.extractStringValue(node));
@@ -72,6 +75,7 @@ public class BasicExtractor
     {
     }
 
+    @Override
     public Object extractObjectForNode(Node node)
     {
       return Integer.valueOf(XMLUtils.extractStringValue(node));
@@ -84,6 +88,7 @@ public class BasicExtractor
     {
     }
 
+    @Override
     public Object extractObjectForNode(Node node)
     {
       return Boolean.valueOf(XMLUtils.extractStringValue(node));
@@ -96,6 +101,7 @@ public class BasicExtractor
     {
     }
 
+    @Override
     public Object extractObjectForNode(Node node)
     {
       return Timestamp.valueOf(XMLUtils.extractStringValue(node));

@@ -25,6 +25,7 @@ public class VelocitySilentTest implements ContextAware
     return this;
   }
 
+  @Override
   public String toString()
   {
     return null;

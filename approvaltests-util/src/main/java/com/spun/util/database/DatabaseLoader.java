@@ -20,32 +20,38 @@ public final class DatabaseLoader<T extends DatabaseObject> implements DatabaseC
     return !((cache == null) || (cache instanceof DatabaseLoader));
   }
 
+  @Override
   public boolean equals(Object object)
   {
     return (object instanceof DatabaseLoader);
   }
 
   /*                     UNSUPPORTED METHODS                                */
+  @Override
   public Class<T> getObjectType()
   {
     throw new UnsupportedOperationException(ERROR_TEXT);
   }
 
+  @Override
   public boolean isLinkBackOn()
   {
     throw new UnsupportedOperationException(ERROR_TEXT);
   }
 
+  @Override
   public void load(Statement stmt)
   {
     throw new UnsupportedOperationException(ERROR_TEXT);
   }
 
+  @Override
   public void reset(Statement stmt)
   {
     throw new UnsupportedOperationException(ERROR_TEXT);
   }
 
+  @Override
   public T get(int pkey)
   {
     throw new UnsupportedOperationException(ERROR_TEXT);

@@ -11,6 +11,7 @@ public final class TimeOut implements Runnable
     new Thread(this).start();
   }
 
+  @Override
   public void run()
   {
     SimpleLogger.event("launched");

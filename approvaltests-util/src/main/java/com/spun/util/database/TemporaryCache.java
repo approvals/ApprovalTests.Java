@@ -57,11 +57,13 @@ public class TemporaryCache<T extends DatabaseObject> implements DatabaseCache<T
     defaultClass = null;
   }
 
+  @Override
   public Class<T> getObjectType()
   {
     return defaultClass;
   }
 
+  @Override
   public boolean isLinkBackOn()
   {
     return linkBack;
@@ -70,6 +72,7 @@ public class TemporaryCache<T extends DatabaseObject> implements DatabaseCache<T
   /**
    * loads the chache from the database
    **/
+  @Override
   public synchronized void load(Statement stmt)
   {
     throw new UnsupportedOperationException("This only supports loaded objects");
@@ -78,6 +81,7 @@ public class TemporaryCache<T extends DatabaseObject> implements DatabaseCache<T
   /**
    * clears the cache and reloads it from the database
    **/
+  @Override
   public void reset(Statement stmt)
   {
     throw new UnsupportedOperationException("This only supports loaded objects");
@@ -86,6 +90,7 @@ public class TemporaryCache<T extends DatabaseObject> implements DatabaseCache<T
   /**
    * @return the object from the cache with the corosponding pkey
    **/
+  @Override
   public T get(int pkey)
   {
     return cache.get(pkey);

@@ -54,6 +54,7 @@ public class FileMonitorTest
   }
   private class TestListener implements FileListener
   {
+    @Override
     public void fileChanged(File file)
     {
       done = true;

@@ -66,6 +66,7 @@ public class Counter
     return new DateDifference(System.currentTimeMillis() - lastTime);
   }
 
+  @Override
   public String toString()
   {
     return "Counter [Count, Time] = [" + count + ", " + getLastTimeDifference().getStandardTimeText(2) + "]";

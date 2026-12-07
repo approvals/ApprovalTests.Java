@@ -139,6 +139,7 @@ public class EventTime
     return new DateDifference(getAverageTime());
   }
 
+  @Override
   public String toString()
   {
     String value = "com.spun.util.timers.EventTime[";
@@ -162,6 +163,7 @@ public class EventTime
       this.asc = asc ? 1 : -1;
     }
 
+    @Override
     public int compare(EventTime o1, EventTime o2) throws java.lang.ClassCastException
     {
       if ((o1 instanceof EventTime) && (o2 instanceof EventTime))

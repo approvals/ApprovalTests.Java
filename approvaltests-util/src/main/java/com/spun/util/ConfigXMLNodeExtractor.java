@@ -9,6 +9,7 @@ import java.util.HashMap;
 
 public class ConfigXMLNodeExtractor implements XMLNodeExtractor
 {
+  @Override
   public void extractProperty(Node node, HashMap<String, Object> properties)
   {
     //String name = node.getNodeName();

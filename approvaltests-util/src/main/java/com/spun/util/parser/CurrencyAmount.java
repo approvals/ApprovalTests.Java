@@ -7,6 +7,7 @@ public class CurrencyAmount extends TemplateDouble
     super(amount, "$", "", 2, 2);
   }
 
+  @Override
   public String toString()
   {
     return inFormat("$", 2, 2, null, true);

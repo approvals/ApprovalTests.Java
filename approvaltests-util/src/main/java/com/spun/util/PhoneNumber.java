@@ -459,6 +459,7 @@ public class PhoneNumber
     return originalValue;
   }
 
+  @Override
   public String toString()
   {
     return getValue();
