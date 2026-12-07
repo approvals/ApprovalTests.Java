@@ -50,6 +50,7 @@ public class FileApprover implements ApprovalApprover
     return () -> FileApprover.errorGenerator = old;
   }
 
+  @Override
   public VerifyResult approve()
   {
     tracker.assertUnique(FileUtils.getResolvedPath(approved));
@@ -59,6 +60,7 @@ public class FileApprover implements ApprovalApprover
     return approver.call(received, approved);
   }
 
+  @Override
   public void cleanUpAfterSuccess(ApprovalFailureReporter reporter)
   {
     writer.cleanUpReceived(received);
@@ -69,6 +71,7 @@ public class FileApprover implements ApprovalApprover
     }
   }
 
+  @Override
   public VerifyResult reportFailure(ApprovalFailureReporter reporter)
   {
     FailedFileLog.log(received, approved);
@@ -81,6 +84,7 @@ public class FileApprover implements ApprovalApprover
     return VerifyResult.FAILURE;
   }
 
+  @Override
   public void fail()
   {
     throw errorGenerator.call(FileUtils.getResolvedPath(received), FileUtils.getResolvedPath(approved));
