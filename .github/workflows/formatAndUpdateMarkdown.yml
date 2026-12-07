@@ -15,7 +15,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - uses: jdx/mise-action@v5.3.0
+      - uses: jdx/mise-action@v5.5.0
       - name: Add missing @Override annotations (Error Prone)
         run: mvn -B -P errorprone-fix -DskipTests clean test-compile
       - run: ./format_code.sh
