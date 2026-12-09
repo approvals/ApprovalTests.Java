@@ -6,6 +6,7 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertNull;
+import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 public class ReporterChainingTest
@@ -68,15 +69,9 @@ public class ReporterChainingTest
     ExceptionThrowingReporter exception1 = new ExceptionThrowingReporter();
     ExceptionThrowingReporter exception2 = new ExceptionThrowingReporter();
     MultiReporter reporter = new MultiReporter(exception1, exception2);
-    try
-    {
-      reporter.report("Hello", "world");
-    }
-    catch (Throwable t)
-    {
-      assertTrue(exception1.run);
-      assertTrue(exception2.run);
-      Approvals.verify(t.getMessage());
-    }
+    Throwable t = assertThrows(MultipleExceptions.class, () -> reporter.report("Hello", "world"));
+    assertTrue(exception1.run);
+    assertTrue(exception2.run);
+    Approvals.verify(t.getMessage());
   }
 }
