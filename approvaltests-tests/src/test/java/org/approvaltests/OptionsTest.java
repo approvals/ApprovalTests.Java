@@ -28,6 +28,7 @@ import java.util.List;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertNotEquals;
+import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 public class OptionsTest
@@ -37,14 +38,8 @@ public class OptionsTest
   {
     ApprovalFailureReporterSpy reporter = new ApprovalFailureReporterSpy();
     Options options = new Options(reporter);
-    try
-    {
-      Approvals.verify("hallo", options);
-    }
-    catch (Error error)
-    {
-      assertTrue(reporter.hasBeenCalled());
-    }
+    assertThrows(Error.class, () -> Approvals.verify("hallo", options));
+    assertTrue(reporter.hasBeenCalled());
   }
 
   @Test
@@ -52,14 +47,8 @@ public class OptionsTest
   {
     ApprovalFailureReporterSpy reporter = new ApprovalFailureReporterSpy();
     Options options = new Options().withReporter(reporter);
-    try
-    {
-      Approvals.verify("hallo", options);
-    }
-    catch (Error error)
-    {
-      assertTrue(reporter.hasBeenCalled());
-    }
+    assertThrows(Error.class, () -> Approvals.verify("hallo", options));
+    assertTrue(reporter.hasBeenCalled());
   }
 
   @Test
