@@ -1,1 +1,0 @@
-tests run: 1, failures: 0

@@ -22,9 +22,7 @@
   * [Customer Approvers](#customer-approvers)
   * [Using Alternative Base Directory for Approval Output Files](#using-alternative-base-directory-for-approval-output-files)
   * [Using Subdirectories for Approval Output Files](#using-subdirectories-for-approval-output-files)
-  * [PackageLevelSettings](#packagelevelsettings)
-  * [Test Commit Revert (TCR)](#test-commit-revert-tcr)
-    * [Usage](#usage)<!-- endToc -->
+  * [PackageLevelSettings](#packagelevelsettings)<!-- endToc -->
 
 ## x.y.z
 
@@ -112,19 +110,6 @@ Approved and received files can be stored in a preferred location.
 
 Package Level Settings allows for programmatic setting of configuration at the package level.
 [More Here](Configuration.md#packagelevelsetting)
-
-## Test Commit Revert (TCR)
-
-Note: This has been removed. Please use [TCR-Extension](https://github.com/LarsEckart/tcr-extension)
-
-
-### Usage
-
-Use this with caution. I find Test Commit/Revert helpful when doing a strict refactoring. It is unusable when creating approvaltests as the first run always fails and gets reverted.
-Often I will have a test extend TCR for short periods then remove it after I'm out of a refactoring mode.
-
-This also works well with [Arlo Belshee's Git Notation](https://github.com/RefactoringCombos/ArlosCommitNotation) 
-
 
 ---
 

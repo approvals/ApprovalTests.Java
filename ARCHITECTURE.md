@@ -91,10 +91,6 @@ An alternative approval mode where the expected value lives inside the test sour
 
 `LegacyApprovals` — utilities for approval-testing hard-to-test legacy code via lock-down tests over input permutations.
 
-### `testcommitrevert/`
-
-`TestCommitRevertRunner` — a test runner for the TCR (Test && Commit || Revert) workflow.
-
 ### `integrations/junit5/`
 
 JUnit 5 extensions for approval tests.
