@@ -43,6 +43,7 @@
 * verify [an exception's message](how_to/VerifyExceptions.md#top)
 * verify [a file](how_to/VerifyFile.md#top)
 * [use a custom writer](how_to/UseCustomWriter.md#top)
+* [report nothing on failure](how_to/ReportNothing.md#top)
 * [name approved files with a template](how_to/TemplatedFileNames.md#top)
 * [auto approve](how_to/AutoApprove.md#top) new or changed output
 * verify [console output](how_to/VerifyConsoleOutput.md#top)
