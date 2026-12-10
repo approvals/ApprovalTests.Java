@@ -27,7 +27,10 @@ Approvals.verify("Hello from a templated name", options);
 <sup><a href='/approvaltests-tests/src/test/java/org/approvaltests/TemplatedFileNamesTest.java#L12-L16' title='Snippet source file'>snippet source</a> | <a href='#snippet-templated_file_names' title='Start of snippet'>anchor</a></sup>
 <!-- endSnippet -->
 
-The approved file is now named from the template:
+The approved file is now named from the template.
+Relative to `TemplatedFileNamesTest.java`, it is:
+
+`approved_files/TemplatedFileNamesTest--verifyWithTemplate.approved.txt`:
 
 <!-- snippet: TemplatedFileNamesTest--verifyWithTemplate.approved.txt -->
 <a id='snippet-TemplatedFileNamesTest--verifyWithTemplate.approved.txt'></a>
@@ -73,5 +76,3 @@ public static final String DEFAULT_TEMPLATE = "{test_source_directory}/{approval
 ---
 
 [Back to User Guide](../README.md#top)
-ok
-

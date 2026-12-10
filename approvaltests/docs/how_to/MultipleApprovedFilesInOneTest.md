@@ -30,7 +30,9 @@ Approvals.verify("Subject: Order shipped", files.next());
 <sup><a href='/approvaltests-tests/src/test/java/org/approvaltests/namer/MultipleApprovedFilesTest.java#L11-L15' title='Snippet source file'>snippet source</a> | <a href='#snippet-multiple_approved_files' title='Start of snippet'>anchor</a></sup>
 <!-- endSnippet -->
 
-Each call gets its own numbered approved file, `MultipleApprovedFilesTest.severalFilesInOneTest.1.approved.txt` and `MultipleApprovedFilesTest.severalFilesInOneTest.2.approved.txt`.
+Each call gets its own numbered approved file, next to `MultipleApprovedFilesTest.java`:
+
+`MultipleApprovedFilesTest.severalFilesInOneTest.1.approved.txt`:
 
 <!-- snippet: MultipleApprovedFilesTest.severalFilesInOneTest.1.approved.txt -->
 <a id='snippet-MultipleApprovedFilesTest.severalFilesInOneTest.1.approved.txt'></a>
@@ -39,6 +41,8 @@ Dear Ann, your order has shipped.
 ```
 <sup><a href='/approvaltests-tests/src/test/java/org/approvaltests/namer/MultipleApprovedFilesTest.severalFilesInOneTest.1.approved.txt#L1-L1' title='Snippet source file'>snippet source</a> | <a href='#snippet-MultipleApprovedFilesTest.severalFilesInOneTest.1.approved.txt' title='Start of snippet'>anchor</a></sup>
 <!-- endSnippet -->
+
+`MultipleApprovedFilesTest.severalFilesInOneTest.2.approved.txt`:
 
 <!-- snippet: MultipleApprovedFilesTest.severalFilesInOneTest.2.approved.txt -->
 <a id='snippet-MultipleApprovedFilesTest.severalFilesInOneTest.2.approved.txt'></a>
@@ -63,6 +67,10 @@ Approvals.verify("order,status\n1001,shipped", files.next().forFile().withExtens
 <sup><a href='/approvaltests-tests/src/test/java/org/approvaltests/namer/MultipleApprovedFilesTest.java#L21-L25' title='Snippet source file'>snippet source</a> | <a href='#snippet-multiple_approved_file_types' title='Start of snippet'>anchor</a></sup>
 <!-- endSnippet -->
 
+This creates these files, next to `MultipleApprovedFilesTest.java`:
+
+`MultipleApprovedFilesTest.severalFileTypesInOneTest.1.approved.html`:
+
 <!-- snippet: MultipleApprovedFilesTest.severalFileTypesInOneTest.1.approved.html -->
 <a id='snippet-MultipleApprovedFilesTest.severalFileTypesInOneTest.1.approved.html'></a>
 ```html
@@ -70,6 +78,8 @@ Approvals.verify("order,status\n1001,shipped", files.next().forFile().withExtens
 ```
 <sup><a href='/approvaltests-tests/src/test/java/org/approvaltests/namer/MultipleApprovedFilesTest.severalFileTypesInOneTest.1.approved.html#L1-L1' title='Snippet source file'>snippet source</a> | <a href='#snippet-MultipleApprovedFilesTest.severalFileTypesInOneTest.1.approved.html' title='Start of snippet'>anchor</a></sup>
 <!-- endSnippet -->
+
+`MultipleApprovedFilesTest.severalFileTypesInOneTest.2.approved.csv`:
 
 <!-- snippet: MultipleApprovedFilesTest.severalFileTypesInOneTest.2.approved.csv -->
 <a id='snippet-MultipleApprovedFilesTest.severalFileTypesInOneTest.2.approved.csv'></a>
