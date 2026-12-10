@@ -24,7 +24,7 @@ What you can do with ApprovalTests.Java, one row per feature.
 | Verify | Verify binary data | [`Approvals.verifyBinary`](../how_to/VerifyBinary.md#top) |
 | Verify | Verify images | [`AwtApprovals.verify`](AwtApprovals.md#top) |
 | Verify | Verify a markdown table of inputs and outputs | [`VerifiableMarkdownTable`](../how_to/TestAVarietyOfValues.md#tables) |
-| Verify | Verify console output | `ConsoleOutput` |
+| Verify | Verify console output | [`ConsoleOutput`](../how_to/VerifyConsoleOutput.md#top) |
 | Verify | Verify a log | [`SimpleLoggerApprovals.verify`](../../../approvaltests-util/docs/reference/SimpleLogger.md#top) |
 | Verify | Verify a sequence of states (storyboard) | [`StoryBoard`, `MarkdownStoryBoard`](StoryBoard.md#top) |
 | Verify | Verify a query and its result | [`Approvals.verify(ExecutableCommand)`](../how_to/PatternsForTestingDataAccessAndRendering.md#top) |
