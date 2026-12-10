@@ -11,7 +11,6 @@
 ## Problem
 I have a Map of keys and values, like settings or a lookup table, and I want to check that all of it is what I expect.
 I want the output to be easy to read & easy to diff. I also want it to be consistent from run to run.
-ok
 
 ## Solution
 
