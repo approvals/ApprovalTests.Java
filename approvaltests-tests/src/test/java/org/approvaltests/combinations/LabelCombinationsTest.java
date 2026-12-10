@@ -18,4 +18,13 @@ public class LabelCombinationsTest
         sizes);
     // end-snippet
   }
+
+  @Test
+  void withoutLabels()
+  {
+    Integer[] quantities = {1, 10};
+    String[] sizes = {"small", "large"};
+    CombinationApprovals
+        .verifyAllCombinations((quantity, size) -> quantity * ("large".equals(size) ? 3 : 2), quantities, sizes);
+  }
 }
