@@ -24,6 +24,7 @@
 * use [MachineNameSpecific Tests](how_to/MachineNameSpecificTest.md#top)
 * verify [Images](reference/AwtApprovals.md#top)
 * remove inconsistent output using [Scrubbers](Scrubbers.md#top)
+* [normalize whitespace](how_to/NormalizeWhitespace.md#top) in your output
 * have [Consistent Time Zones](how_to/ConsistentTimeZones.md#top) in your tests
 * separate and test [Data Access and Rendering](how_to/PatternsForTestingDataAccessAndRendering.md#top)
 * show [nulls in verifyAsJson](how_to/ShowNullsInJson.md#top)
