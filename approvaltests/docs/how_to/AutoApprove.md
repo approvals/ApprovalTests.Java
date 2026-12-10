@@ -8,6 +8,7 @@
   * [Problem](#problem)
   * [Auto approve](#auto-approve)
   * [Auto approve when there is no approved file](#auto-approve-when-there-is-no-approved-file)
+  * [Alternative: approve everything after the run](#alternative-approve-everything-after-the-run)
   * [Possible problems](#possible-problems)
   * [See also](#see-also)<!-- endToc -->
 
@@ -66,6 +67,19 @@ Hello, World!
 <sup><a href='/approvaltests-tests/src/test/java/org/approvaltests/reporters/AutoApproveHowToTest.autoApproveWhenEmpty.approved.txt#L1-L1' title='Snippet source file'>snippet source</a> | <a href='#snippet-AutoApproveHowToTest.autoApproveWhenEmpty.approved.txt' title='Start of snippet'>anchor</a></sup>
 <!-- endSnippet -->
 
+## Alternative: approve everything after the run
+Instead of changing your tests, keep your normal reporter, run the tests, and approve all the failures at once with a Python script.
+Each test run logs its failures to `.approval_tests_temp/.failed_comparison.log` in your project, and downloads `approve_all.py` next to it.
+Run it from your project directory:
+
+`python3 .approval_tests_temp/approve_all.py`
+
+It moves every `.received` file from the last run over its `.approved` file, and lists what it updated.
+The same folder also has `remove_abandoned_files.py`, which deletes approved files that no test used in the last run.
+
+The scripts come from [ApprovalTests.CommonScripts](https://github.com/approvals/ApprovalTests.CommonScripts); see [how to run them](https://github.com/approvals/ApprovalTests.CommonScripts/blob/main/docs/how_to/run.md).
+To stop the download, see [How to disable automatic script downloads](DisableScriptDownloads.md#top).
+
 ## Possible problems
 1. `AutoApproveReporter` hides every regression, because nothing can fail. Use it temporarily, then review the changes with `git diff` before committing.
 1. Do not leave `AutoApproveReporter` in committed tests. Prefer `AutoApproveWhenEmptyReporter`, which still catches changes.
@@ -74,6 +88,7 @@ Hello, World!
 ## See also
 1. [How to configure reporters](ConfigureReporters.md#top)
 1. [How to create a custom reporter](CreateCustomReporter.md#top)
+1. [ApprovalTests.CommonScripts](https://github.com/approvals/ApprovalTests.CommonScripts)
 
 ---
 
