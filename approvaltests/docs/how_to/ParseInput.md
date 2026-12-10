@@ -2,7 +2,15 @@
 
 # How to parse test inputs from the approved text
 
-<!-- toc --><!-- endToc -->
+<!-- toc -->
+## Contents
+
+  * [Problem](#problem)
+  * [Solution](#solution)
+  * [Two inputs of different types](#two-inputs-of-different-types)
+  * [Variations](#variations)
+  * [Possible problems](#possible-problems)
+  * [See also](#see-also)<!-- endToc -->
 
 ## Problem
 I have a table of inputs and expected results, and I don't want to write the inputs twice: once in a data structure and once in the expected text.
