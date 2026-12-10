@@ -51,6 +51,7 @@
 * verify [pairwise combinations](how_to/VerifyPairwiseCombinations.md#top)
 * verify [HTML](how_to/VerifyHtml.md#top)
 * verify [binary data](how_to/VerifyBinary.md#top)
+* verify a [Velocity template](how_to/VerifyVelocityTemplate.md#top)
 * have [several approved files in one test](how_to/MultipleApprovedFilesInOneTest.md#top)
 * [Use Inline Approvals](how_to/InlineApprovals.md)
 * [Use Inline Approvals in Kotlin](how_to/InlineApprovalsInKotlin.md#top)

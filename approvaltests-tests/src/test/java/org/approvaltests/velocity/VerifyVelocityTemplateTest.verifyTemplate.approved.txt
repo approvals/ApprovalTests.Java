@@ -1,0 +1,4 @@
+Shopping list:
+* apples
+* bread
+* cheese

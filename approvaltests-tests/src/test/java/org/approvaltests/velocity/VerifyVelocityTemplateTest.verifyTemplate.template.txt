@@ -1,0 +1,4 @@
+Shopping list:
+#foreach($item in $items)
+* $item
+#end
