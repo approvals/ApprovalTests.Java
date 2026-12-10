@@ -73,7 +73,7 @@ What you can do with ApprovalTests.Java, one row per feature.
 | Configuration | Set defaults for a whole package | [`PackageSettings`](PackageSettings.md#top) |
 | Configuration | Configure the project directory | [`APPROVALTESTS_PROJECT_DIRECTORY`](../how_to/ConfigureProjectDirectory.md#top) |
 | Configuration | Disable approval script downloads | [`APPROVALTESTS_DISABLE_SCRIPT_DOWNLOADS`](../how_to/DisableScriptDownloads.md#top) |
-| Safety | Fail when a test calls verify twice | `Approvals.settings().allowMultipleVerifyCallsForThisMethod` |
+| Safety | Fail when a test calls verify twice | `Approvals.settings().allowMultipleVerifyCallsForThisMethod` ([how to](../how_to/VerifyOncePerTest.md#top)) |
 | Utilities | Assert against a file without a test namer | ❌ missing |
 | Utilities | Run tests in a fixed time zone | [`WithTimeZone`](../how_to/ConsistentTimeZones.md#top) |
 | Utilities | Customize how objects print | [`Printable`](../how_to/PrintableWrappers.md#top) |

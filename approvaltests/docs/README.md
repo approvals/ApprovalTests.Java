@@ -39,6 +39,7 @@
 * verify [a string or object](how_to/VerifyStringOrObject.md#top)
 * verify [a map](how_to/VerifyMap.md#top)
 * [parse test inputs from the approved text](how_to/ParseInput.md#top)
+* [verify more than once in a test](how_to/VerifyOncePerTest.md#top)
 * verify [an exception's message](how_to/VerifyExceptions.md#top)
 * verify [a file](how_to/VerifyFile.md#top)
 * [use a custom writer](how_to/UseCustomWriter.md#top)
