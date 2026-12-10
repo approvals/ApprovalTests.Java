@@ -2,7 +2,14 @@
 
 # How to auto approve
 
-<!-- toc --><!-- endToc -->
+<!-- toc -->
+## Contents
+
+  * [Problem](#problem)
+  * [Auto approve](#auto-approve)
+  * [Auto approve when there is no approved file](#auto-approve-when-there-is-no-approved-file)
+  * [Possible problems](#possible-problems)
+  * [See also](#see-also)<!-- endToc -->
 
 ## Problem
 I am generating lots of approved files, or starting a new test, and I do not want to rename each .received file by hand.
