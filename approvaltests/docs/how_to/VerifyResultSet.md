@@ -2,7 +2,13 @@
 
 # How to verify a JDBC ResultSet
 
-<!-- toc --><!-- endToc -->
+<!-- toc -->
+## Contents
+
+  * [Problem](#problem)
+  * [Solution](#solution)
+  * [Possible problems](#possible-problems)
+  * [See also](#see-also)<!-- endToc -->
 
 ## Problem
 I run a SQL query through JDBC and want to check the rows it returns, without looping over the `ResultSet` and writing an assertion for every column.
