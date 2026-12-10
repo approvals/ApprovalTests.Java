@@ -36,3 +36,4 @@ __pycache__/
 # Temporary build analysis files
 mvn_output.txt
 warnings_raw.txt
+.claude/worktrees/
