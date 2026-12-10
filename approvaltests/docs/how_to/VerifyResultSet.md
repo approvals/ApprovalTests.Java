@@ -11,7 +11,7 @@
   * [See also](#see-also)<!-- endToc -->
 
 ## Problem
-I run a SQL query through JDBC and want to check the rows it returns, without looping over the `ResultSet` and writing an assertion for every column.
+I run a SQL query through JDBC and want to check all the rows & columns it returns.
 
 ## Solution
 Pass the `ResultSet` to `SqlApprovals.verify`.
