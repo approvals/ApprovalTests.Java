@@ -62,8 +62,8 @@ What you can do with ApprovalTests.Java, one row per feature.
 | Reporters | Combine reporters | [`MultiReporter`, `FirstWorkingReporter`](Reporters.md#combining-reporters) |
 | Reporters | Copy the approve command to the clipboard | [`ClipboardReporter`](../how_to/CopyApproveCommandToClipboard.md#top) |
 | Reporters | Report nothing | `QuietReporter` |
-| Reporters | Auto approve | `AutoApproveReporter` |
-| Reporters | Auto approve when there is no approved file | `AutoApproveWhenEmptyReporter` |
+| Reporters | Auto approve | [`AutoApproveReporter`](../how_to/AutoApprove.md#auto-approve) |
+| Reporters | Auto approve when there is no approved file | [`AutoApproveWhenEmptyReporter`](../how_to/AutoApprove.md#auto-approve-when-there-is-no-approved-file) |
 | Reporters | Capture received files from CI | [`FileCaptureReporter`](../how_to/CaptureFilesFromCI.md#top) |
 | Reporters | Choose the reporter with an environment variable | [`APPROVAL_TESTS_USE_REPORTER`](../how_to/ConfigureReporters.md#method-4-environment-variables) |
 | Reporters | Report in a way AI coding agents understand | [`AiCodingAgentReporter`](AiCodingAgentReporter.md#top) |
