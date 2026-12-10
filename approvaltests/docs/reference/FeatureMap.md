@@ -77,7 +77,7 @@ What you can do with ApprovalTests.Java, one row per feature.
 | Utilities | Assert against a file without a test namer | ❌ missing |
 | Utilities | Run tests in a fixed time zone | [`WithTimeZone`](../how_to/ConsistentTimeZones.md#top) |
 | Utilities | Customize how objects print | [`Printable`](../how_to/PrintableWrappers.md#top) |
-| Utilities | Test, commit, or revert (TCR) | `TestCommitRevertTest` |
+| Utilities | Test, commit, or revert (TCR) | [`TestCommitRevertTest`](../how_to/TestCommitRevert.md#top) |
 
 ## Java
 

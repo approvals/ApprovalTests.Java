@@ -57,6 +57,7 @@
 * [Use Inline Approvals](how_to/InlineApprovals.md)
 * [Use Inline Approvals in Kotlin](how_to/InlineApprovalsInKotlin.md#top)
 * Use [@TestFactory](how_to/UseTestFactory.md)
+* [practice test && commit || revert](how_to/TestCommitRevert.md#top)
 
 ### Upgrades
 
