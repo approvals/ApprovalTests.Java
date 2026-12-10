@@ -2,7 +2,13 @@
 
 # How to verify more than once in a test
 
-<!-- toc --><!-- endToc -->
+<!-- toc -->
+## Contents
+
+  * [Problem](#problem)
+  * [Solution](#solution)
+  * [Possible problems](#possible-problems)
+  * [See also](#see-also)<!-- endToc -->
 
 ## Problem
 My test produces several different things, and I want to call verify on each of them.
