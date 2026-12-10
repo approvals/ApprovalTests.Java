@@ -7,6 +7,7 @@
 
   * [Problem](#problem)
   * [Solution](#solution)
+  * [Pro tip: start with an empty string](#pro-tip-start-with-an-empty-string)
   * [What happens on failure](#what-happens-on-failure)
   * [Possible problems](#possible-problems)
   * [See also](#see-also)<!-- endToc -->
@@ -35,6 +36,13 @@ Approvals.verify(squares.joinToString("\n"), Options().inline(expected))
 <!-- endSnippet -->
 
 No `.approved.` file is created, because the expected text is the `expected` string in the test.
+
+## Pro tip: start with an empty string
+
+You don't need to write the expected text yourself.
+Start with `Options().inline("")` and run the test.
+It fails, and the diff tool shows your test method with a new `val expected = """..."""` at the top, holding the actual output.
+Accept that change, then pass the new variable in by changing `inline("")` to `inline(expected)`.
 
 ## What happens on failure
 
