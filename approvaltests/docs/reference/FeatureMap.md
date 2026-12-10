@@ -32,7 +32,7 @@ What you can do with ApprovalTests.Java, one row per feature.
 | Verify | Write your own verify methods | [✅](../how_to/CreateCustomizedVerifyMethods.md#top) |
 | Combinations | Verify all combinations of inputs | [`CombinationApprovals.verifyAllCombinations`](CombinationApprovals.md#top) |
 | Combinations | Verify pairwise combinations | [`CombinationApprovals.verifyBestCoveringPairs`](../how_to/VerifyPairwiseCombinations.md#top) |
-| Combinations | Add headers and labels to combinations | `Labels` |
+| Combinations | Add headers and labels to combinations | [`Labels`](../how_to/LabelCombinations.md#top) |
 | Inputs | Parse test inputs from the approved text | [`ParseInput`](../how_to/ParseInput.md#top) |
 | Inline | Keep the approved text inside the test source | [`Options.inline`](../how_to/InlineApprovals.md#top) |
 | Inline | Choose how inline results are approved | [`InlineOptions`](../explanations/InlineApprovalsWorkflow.md#top) |

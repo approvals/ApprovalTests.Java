@@ -1,0 +1,7 @@
+shippingCost(quantity, size)
+
+
+[quantity: 1, size: small] => 2 
+[quantity: 1, size: large] => 3 
+[quantity: 10, size: small] => 20 
+[quantity: 10, size: large] => 30 
