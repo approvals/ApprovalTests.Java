@@ -53,7 +53,7 @@ What you can do with ApprovalTests.Java, one row per feature.
 | Naming | Separate approved files per OS | [`Approvals.NAMES.asOsSpecificTest`](../how_to/OsSpecificTest.md#top) |
 | Naming | Separate approved files per machine | [`Approvals.NAMES.asMachineNameSpecificTest`](../how_to/MachineNameSpecificTest.md#top) |
 | Naming | Several approved files in one test | [`Approvals.NAMES.useMultipleFiles`](../how_to/MultipleApprovedFilesInOneTest.md#top) |
-| Naming | Name files with a template | `TemplatedCustomNamer` |
+| Naming | Name files with a template | [`TemplatedCustomNamer`](../how_to/TemplatedFileNames.md#top) |
 | Naming | Use a custom namer | [`Options.forFile().withNamer`](Options.md#custom-namer) |
 | Naming | Put approved files in a subdirectory | [`ApprovalTestPackageSettings.USE_APPROVAL_SUBDIRECTORY`](../Configuration.md#package-level-settings) |
 | Naming | Put approved files in another base directory | [`ApprovalTestPackageSettings.APPROVAL_BASE_DIRECTORY`](../Configuration.md#alternative-base-directory-for-output-files) |

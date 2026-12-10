@@ -39,6 +39,7 @@
 * verify [an exception's message](how_to/VerifyExceptions.md#top)
 * verify [a file](how_to/VerifyFile.md#top)
 * [use a custom writer](how_to/UseCustomWriter.md#top)
+* [name approved files with a template](how_to/TemplatedFileNames.md#top)
 * verify [JSON](how_to/VerifyJson.md#top)
 * verify [XML](how_to/VerifyXml.md#top)
 * verify [pairwise combinations](how_to/VerifyPairwiseCombinations.md#top)
