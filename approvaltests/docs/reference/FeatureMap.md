@@ -13,7 +13,7 @@ What you can do with ApprovalTests.Java, one row per feature.
 |---|---|---|
 | Verify | Verify a string or object | [`Approvals.verify`](../how_to/VerifyStringOrObject.md#top) |
 | Verify | Verify each item in a list | [`Approvals.verifyAll`](../how_to/TestAVarietyOfValues.md#top) |
-| Verify | Verify a map | `Approvals.verify(Map)` |
+| Verify | Verify a map | [`Approvals.verify(Map)`](../how_to/VerifyMap.md#top) |
 | Verify | Verify an exception's message | [`Approvals.verifyException`](../how_to/VerifyExceptions.md#top) |
 | Verify | Verify a file | [`Approvals.verify(File)`](../how_to/VerifyFile.md#top) |
 | Verify | Verify every file in a directory | [`Approvals.verifyEachFileInDirectory`](../how_to/VerifyMultipleFiles.md#top) |

@@ -39,6 +39,7 @@
 * [Verify an exception's message](how_to/VerifyExceptions.md#top)
 * [Verify XML](how_to/VerifyXml.md#top)
 * [Verify a JSON string](how_to/VerifyJson.md#top)
+* [Verify a map](how_to/VerifyMap.md#top)
 * [Use Inline Approvals](how_to/InlineApprovals.md)
 * Use [@TestFactory](how_to/UseTestFactory.md)
 
