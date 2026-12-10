@@ -3,7 +3,6 @@ package org.approvaltests;
 import org.junit.jupiter.api.Test;
 
 import java.io.File;
-import java.io.StringReader;
 
 import com.spun.util.io.FileUtils;
 
@@ -12,8 +11,9 @@ public class VerifyFileTest
   @Test
   void verifyFile()
   {
-    File report = FileUtils.saveToFile("report_", ".txt", new StringReader("Total sales: 42"));
     // begin-snippet: verify_file
+    File report = new File("target/sales-report.txt");
+    FileUtils.writeFile(report, "Total sales: 42\n"); // your code generates the file
     Approvals.verify(report);
     // end-snippet
   }
