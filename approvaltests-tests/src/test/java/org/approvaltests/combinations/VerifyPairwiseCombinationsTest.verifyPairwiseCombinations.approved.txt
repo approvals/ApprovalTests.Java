@@ -1,0 +1,15 @@
+Testing an optimized 13/36 scenarios:
+
+[Chrome, Linux, 800] => Chrome on Linux at 800px 
+[Chrome, Windows, 1280] => Chrome on Windows at 1280px 
+[Chrome, macOS, 1920] => Chrome on macOS at 1920px 
+[Chrome, Linux, 3840] => Chrome on Linux at 3840px 
+[Firefox, Windows, 800] => Firefox on Windows at 800px 
+[Firefox, Linux, 1280] => Firefox on Linux at 1280px 
+[Firefox, Linux, 1920] => Firefox on Linux at 1920px 
+[Firefox, macOS, 3840] => Firefox on macOS at 3840px 
+[Safari, macOS, 800] => Safari on macOS at 800px 
+[Safari, Linux, 1280] => Safari on Linux at 1280px 
+[Safari, Windows, 1920] => Safari on Windows at 1920px 
+[Safari, Windows, 3840] => Safari on Windows at 3840px 
+[Firefox, macOS, 1280] => Firefox on macOS at 1280px 

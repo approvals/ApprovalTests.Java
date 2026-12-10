@@ -39,6 +39,7 @@
 * [use a custom writer](how_to/UseCustomWriter.md#top)
 * verify [JSON](how_to/VerifyJson.md#top)
 * verify [XML](how_to/VerifyXml.md#top)
+* verify [pairwise combinations](how_to/VerifyPairwiseCombinations.md#top)
 * verify [HTML](how_to/VerifyHtml.md#top)
 * verify [binary data](how_to/VerifyBinary.md#top)
 * [Use Inline Approvals](how_to/InlineApprovals.md)

@@ -31,7 +31,7 @@ What you can do with ApprovalTests.Java, one row per feature.
 | Verify | Make your own objects verifiable | [`Verifiable`](../how_to/CreateCustomizedVerifyMethods.md#top) |
 | Verify | Write your own verify methods | [✅](../how_to/CreateCustomizedVerifyMethods.md#top) |
 | Combinations | Verify all combinations of inputs | [`CombinationApprovals.verifyAllCombinations`](CombinationApprovals.md#top) |
-| Combinations | Verify pairwise combinations | `CombinationApprovals.verifyBestCoveringPairs` |
+| Combinations | Verify pairwise combinations | [`CombinationApprovals.verifyBestCoveringPairs`](../how_to/VerifyPairwiseCombinations.md#top) |
 | Combinations | Add headers and labels to combinations | `Labels` |
 | Inputs | Parse test inputs from the approved text | `ParseInput` |
 | Inline | Keep the approved text inside the test source | [`Options.inline`](../how_to/InlineApprovals.md#top) |
