@@ -33,9 +33,30 @@ The expected text lives in the test itself, so there is no separate `.approved` 
 To add a case, add a line.
 If the output is wrong, the test fails and shows the text with the actual results.
 
+## Two inputs of different types
+
+Separate the inputs with a comma, and give `withTypes` one type per input.
+Here the first input is an `Integer` and the second a `String`, and `verifyAll` takes a lambda with both.
+
+<!-- snippet: parse_input_two_types -->
+<a id='snippet-parse_input_two_types'></a>
+```java
+var expected = """
+    3, ab -> ababab
+    1, hello -> hello
+    2, hi -> hihi
+    """;
+ParseInput.from(expected).withTypes(Integer.class, String.class)
+    .verifyAll((count, text) -> text.repeat(count));
+```
+<sup><a href='/approvaltests-tests/src/test/java/org/approvaltests/ParseInputHowToTest.java#L24-L32' title='Snippet source file'>snippet source</a> | <a href='#snippet-parse_input_two_types' title='Start of snippet'>anchor</a></sup>
+<!-- endSnippet -->
+
+The inputs arrive in the same order as the types.
+
 ## Variations
 
-* `withTypes(Integer.class, Double.class)` parses comma separated inputs into several parameters, up to three.
+* `withTypes` takes up to three types, for up to three inputs.
 * `withTypes(Integer[].class)` parses `1, 2, 3` into an array.
 * `transformTo(...)` takes your own functions instead of types.
 * `multiline()` lets a case's output span several lines.
