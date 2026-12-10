@@ -3,7 +3,9 @@
 # How to verify a Velocity template
 
 <!-- toc -->
-<!-- endToc -->
+## Contents
+
+  * [Problem](#problem)<!-- endToc -->
 
 ## Problem
 My code fills in a Velocity template to produce a report or a page, and I want to check the result with an approval test.
