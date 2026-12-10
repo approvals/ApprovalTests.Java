@@ -1,68 +1,49 @@
 <a id="top"></a>
 
-# How to verify more than once in a test
+# How to verify the same result more than once in a test
 
 <!-- toc -->
 ## Contents
 
   * [Problem](#problem)
   * [Solution](#solution)
-  * [Possible problems](#possible-problems)
-  * [See also](#see-also)<!-- endToc -->
+  * [Possible problems](#possible-problems)<!-- endToc -->
 
 ## Problem
-My test produces several different things, and I want to call verify on each of them.
-ApprovalTests fails with a duplicate verify error, and I want to know why and how to allow it.
+I have two different ways of producing the same result.
+I want to verify both against the same approved file, so they are both right and stay in sync.
 
 ## Solution
-
-By default, ApprovalTests allows one verify per test, because every verify would otherwise compare against the same approved file.
-A second verify throws `ApprovalsDuplicateVerifyException`.
-
-To allow more, call `allowMultipleVerifyCallsForThisMethod` in the test.
-Give each extra verify its own name with `withAdditionalInformation`, so each thing gets its own approved file.
+By default, a second verify in the same test throws `ApprovalsDuplicateVerifyException`, because it would compare against the same approved file.
+Here that is exactly what you want, so allow it with `allowMultipleVerifyCallsForThisMethod`, then verify each way.
 
 <!-- snippet: allow_multiple_verify_calls -->
 <a id='snippet-allow_multiple_verify_calls'></a>
 ```java
 Approvals.settings().allowMultipleVerifyCallsForThisMethod();
-Approvals.verify("first result");
-Approvals.verify("second result", new Options().forFile().withAdditionalInformation("second"));
+Approvals.verify(String.join(", ", names));
+Approvals.verify(joinWithLoop(names));
 ```
-<sup><a href='/approvaltests-tests/src/test/java/org/approvaltests/VerifyOncePerTestHowToTest.java#L11-L15' title='Snippet source file'>snippet source</a> | <a href='#snippet-allow_multiple_verify_calls' title='Start of snippet'>anchor</a></sup>
+<sup><a href='/approvaltests-tests/src/test/java/org/approvaltests/VerifyOncePerTestHowToTest.java#L14-L18' title='Snippet source file'>snippet source</a> | <a href='#snippet-allow_multiple_verify_calls' title='Start of snippet'>anchor</a></sup>
 <!-- endSnippet -->
 
-This creates two approved files.
+Both calls compare against one approved file.
+`VerifyOncePerTestHowToTest.twoWaysToTheSameResult.approved.txt`:
 
-`VerifyOncePerTestHowToTest.verifyTwiceInOneTest.approved.txt`
-
-<!-- snippet: VerifyOncePerTestHowToTest.verifyTwiceInOneTest.approved.txt -->
-<a id='snippet-VerifyOncePerTestHowToTest.verifyTwiceInOneTest.approved.txt'></a>
+<!-- snippet: VerifyOncePerTestHowToTest.twoWaysToTheSameResult.approved.txt -->
+<a id='snippet-VerifyOncePerTestHowToTest.twoWaysToTheSameResult.approved.txt'></a>
 ```txt
-first result
+Ann, Bob, Cy
 ```
-<sup><a href='/approvaltests-tests/src/test/java/org/approvaltests/VerifyOncePerTestHowToTest.verifyTwiceInOneTest.approved.txt#L1-L1' title='Snippet source file'>snippet source</a> | <a href='#snippet-VerifyOncePerTestHowToTest.verifyTwiceInOneTest.approved.txt' title='Start of snippet'>anchor</a></sup>
+<sup><a href='/approvaltests-tests/src/test/java/org/approvaltests/VerifyOncePerTestHowToTest.twoWaysToTheSameResult.approved.txt#L1-L1' title='Snippet source file'>snippet source</a> | <a href='#snippet-VerifyOncePerTestHowToTest.twoWaysToTheSameResult.approved.txt' title='Start of snippet'>anchor</a></sup>
 <!-- endSnippet -->
 
-`VerifyOncePerTestHowToTest.verifyTwiceInOneTest.second.approved.txt`
-
-<!-- snippet: VerifyOncePerTestHowToTest.verifyTwiceInOneTest.second.approved.txt -->
-<a id='snippet-VerifyOncePerTestHowToTest.verifyTwiceInOneTest.second.approved.txt'></a>
-```txt
-second result
-```
-<sup><a href='/approvaltests-tests/src/test/java/org/approvaltests/VerifyOncePerTestHowToTest.verifyTwiceInOneTest.second.approved.txt#L1-L1' title='Snippet source file'>snippet source</a> | <a href='#snippet-VerifyOncePerTestHowToTest.verifyTwiceInOneTest.second.approved.txt' title='Start of snippet'>anchor</a></sup>
-<!-- endSnippet -->
+If either way changes, the test fails until they agree again.
 
 ## Possible problems
+* To allow it for every test in a class, use `allowMultipleVerifyCallsForThisClass`.
+* If you want to verify different things in one test, each with its own approved file, see [How to have several approved files in one test](MultipleApprovedFilesInOneTest.md#top).
 
-Without `withAdditionalInformation`, all verifies use the same approved file, so they must produce identical text.
-That fits only when you want several ways of producing the same thing to agree.
+---
 
-Often the better fix is to split the test in two.
-To allow it for every test in a class, use `allowMultipleVerifyCallsForThisClass`.
-
-## See also
-
-* [Multiple approved files in one test](MultipleApprovedFilesInOneTest.md#top)
-* [Templated file names](TemplatedFileNames.md#top)
+[Back to User Guide](../README.md#top)
