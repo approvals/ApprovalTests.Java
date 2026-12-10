@@ -11,7 +11,7 @@ What you can do with ApprovalTests.Java, one row per feature.
 
 | Area | Feature | Java |
 |---|---|---|
-| Verify | Verify a string or object | `Approvals.verify` |
+| Verify | Verify a string or object | [`Approvals.verify`](../how_to/VerifyStringOrObject.md#top) |
 | Verify | Verify each item in a list | [`Approvals.verifyAll`](../how_to/TestAVarietyOfValues.md#top) |
 | Verify | Verify a map | `Approvals.verify(Map)` |
 | Verify | Verify an exception's message | [`Approvals.verifyException`](../how_to/VerifyExceptions.md#top) |

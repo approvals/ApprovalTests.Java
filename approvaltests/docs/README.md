@@ -32,6 +32,7 @@
 * [configure project directory for CI and build tools](how_to/ConfigureProjectDirectory.md)
 * [disable automatic script downloads](how_to/DisableScriptDownloads.md)
 * Create [customized verify methods](how_to/CreateCustomizedVerifyMethods.md)
+* [verify a string or object](how_to/VerifyStringOrObject.md#top)
 * [Verify binary data](how_to/VerifyBinary.md#top)
 * [Verify an exception's message](how_to/VerifyExceptions.md#top)
 * [Use Inline Approvals](how_to/InlineApprovals.md)
