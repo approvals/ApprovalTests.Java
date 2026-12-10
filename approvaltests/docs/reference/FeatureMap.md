@@ -60,7 +60,7 @@ What you can do with ApprovalTests.Java, one row per feature.
 | Reporters | Open a diff tool on failure | [`DiffReporter`](Reporters.md#top) |
 | Reporters | Use a specific diff tool | [`ReportWithBeyondCompare`, `ReportWithKdiff3`, ...](Reporters.md#supported-diff-tools) |
 | Reporters | Combine reporters | [`MultiReporter`, `FirstWorkingReporter`](Reporters.md#combining-reporters) |
-| Reporters | Copy the approve command to the clipboard | `ClipboardReporter` |
+| Reporters | Copy the approve command to the clipboard | [`ClipboardReporter`](../how_to/CopyApproveCommandToClipboard.md#top) |
 | Reporters | Report nothing | `QuietReporter` |
 | Reporters | Auto approve | `AutoApproveReporter` |
 | Reporters | Auto approve when there is no approved file | `AutoApproveWhenEmptyReporter` |

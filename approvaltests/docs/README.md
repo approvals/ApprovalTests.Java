@@ -30,6 +30,7 @@
 * separate and test [Data Access and Rendering](how_to/PatternsForTestingDataAccessAndRendering.md#top)
 * show [nulls in verifyAsJson](how_to/ShowNullsInJson.md#top)
 * [test a variety of values](reference/CombinationApprovals.md)
+* [copy the approve command to the clipboard](how_to/CopyApproveCommandToClipboard.md#top)
 * [capture .received. files from CI](how_to/CaptureFilesFromCI.md)
 * [configure project directory for CI and build tools](how_to/ConfigureProjectDirectory.md)
 * [disable automatic script downloads](how_to/DisableScriptDownloads.md)
