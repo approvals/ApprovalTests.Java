@@ -22,6 +22,7 @@
 * use [Printable Wrappers](how_to/PrintableWrappers.md#top)
 * use [Parameterized Tests](how_to/ParameterizedTest.md#top)
 * use [MachineNameSpecific Tests](how_to/MachineNameSpecificTest.md#top)
+* use [OS-specific approved files](how_to/OsSpecificTest.md#top)
 * verify [Images](reference/AwtApprovals.md#top)
 * remove inconsistent output using [Scrubbers](Scrubbers.md#top)
 * [normalize whitespace](how_to/NormalizeWhitespace.md#top) in your output

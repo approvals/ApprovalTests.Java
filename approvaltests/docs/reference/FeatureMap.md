@@ -50,7 +50,7 @@ What you can do with ApprovalTests.Java, one row per feature.
 | Naming | Name files after the test | [✅](Naming.md#top) |
 | Naming | Add extra information to the file name | [`Options.forFile().withAdditionalInformation`](Naming.md#additional-naming-parameters) |
 | Naming | Name files for parameterized tests | [`Approvals.NAMES.withParameters`](../how_to/ParameterizedTest.md#top) |
-| Naming | Separate approved files per OS | `Approvals.NAMES.asOsSpecificTest` |
+| Naming | Separate approved files per OS | [`Approvals.NAMES.asOsSpecificTest`](../how_to/OsSpecificTest.md#top) |
 | Naming | Separate approved files per machine | [`Approvals.NAMES.asMachineNameSpecificTest`](../how_to/MachineNameSpecificTest.md#top) |
 | Naming | Several approved files in one test | `Approvals.NAMES.useMultipleFiles` |
 | Naming | Name files with a template | `TemplatedCustomNamer` |
