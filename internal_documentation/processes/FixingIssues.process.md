@@ -17,7 +17,7 @@ If you don't have the URL of the issue or pull request, ask for it.
     *   Focus on addressing the root cause identified by the failing test.
 
 4.  **Verify the Fix**:
-    *   Run the test suite (`./build_and_test.sh`).
+    *   Run the test suite (`./build_and_test`).
     *   Confirm that the previously failing test now passes.
     *   Ensure **all** other tests continue to pass, verifying no regressions were introduced.
 

@@ -2,11 +2,14 @@
 
 ## Build & Test
 - **Full build:** `./build_and_test` (takes 1-2 min; auto-formats code via Maven formatter plugin)
-- **Single test:** `./build_and_test -pl approvaltests-tests -Dtest=ClassName#methodName`
+- **Single test:** `./build_and_test -pl approvaltests-tests -am -Dsurefire.failIfNoSpecifiedTests=false -Dtest=ClassName#methodName` (`-am` builds the modules it depends on; without it the test module may not compile)
 - Tests run with `en_US` locale (surefire config). Java target is 1.8.
 
 ## Architecture
 See **ARCHITECTURE.md** for the full codemap (module structure, key types, and the verify flow). In short: Writers generate output → Namers determine file paths → Approvers compare received vs. approved → Reporters show diffs on failure. Entry point: `Approvals.verify()`.
+
+## Processes
+Step-by-step processes (feature development, fixing issues, writing how-tos, upgrading dependencies) live in `internal_documentation/processes/`.
 
 ## Key Rules
 - **NEVER** approve a test (update `.approved.*` files) automatically — always prompt the user. Commit `.approved.*` files; never commit `.received.*` files.
