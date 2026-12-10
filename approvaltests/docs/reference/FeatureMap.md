@@ -19,7 +19,7 @@ What you can do with ApprovalTests.Java, one row per feature.
 | Verify | Verify every file in a directory | [`Approvals.verifyEachFileInDirectory`](../how_to/VerifyMultipleFiles.md#top) |
 | Verify | Verify JSON | `JsonApprovals.verifyJson` |
 | Verify | Verify an object as JSON | [`JsonApprovals.verifyAsJson`](../how_to/ShowNullsInJson.md#top) |
-| Verify | Verify XML | `Approvals.verifyXml` |
+| Verify | Verify XML | [`Approvals.verifyXml`](../how_to/VerifyXml.md#top) |
 | Verify | Verify HTML | [`Approvals.verifyHtml`](../how_to/VerifyHtml.md#top) |
 | Verify | Verify binary data | [`Approvals.verifyBinary`](../how_to/VerifyBinary.md#top) |
 | Verify | Verify images | [`AwtApprovals.verify`](AwtApprovals.md#top) |
