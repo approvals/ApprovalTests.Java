@@ -33,6 +33,7 @@
 * [disable automatic script downloads](how_to/DisableScriptDownloads.md)
 * Create [customized verify methods](how_to/CreateCustomizedVerifyMethods.md)
 * [verify a string or object](how_to/VerifyStringOrObject.md#top)
+* [Verify a file](how_to/VerifyFile.md#top)
 * [Verify binary data](how_to/VerifyBinary.md#top)
 * [Verify HTML](how_to/VerifyHtml.md#top)
 * [Verify an exception's message](how_to/VerifyExceptions.md#top)

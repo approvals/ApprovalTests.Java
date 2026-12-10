@@ -15,7 +15,7 @@ What you can do with ApprovalTests.Java, one row per feature.
 | Verify | Verify each item in a list | [`Approvals.verifyAll`](../how_to/TestAVarietyOfValues.md#top) |
 | Verify | Verify a map | `Approvals.verify(Map)` |
 | Verify | Verify an exception's message | [`Approvals.verifyException`](../how_to/VerifyExceptions.md#top) |
-| Verify | Verify a file | `Approvals.verify(File)` |
+| Verify | Verify a file | [`Approvals.verify(File)`](../how_to/VerifyFile.md#top) |
 | Verify | Verify every file in a directory | [`Approvals.verifyEachFileInDirectory`](../how_to/VerifyMultipleFiles.md#top) |
 | Verify | Verify JSON | [`JsonApprovals.verifyJson`](../how_to/VerifyJson.md#top) |
 | Verify | Verify an object as JSON | [`JsonApprovals.verifyAsJson`](../how_to/ShowNullsInJson.md#top) |
