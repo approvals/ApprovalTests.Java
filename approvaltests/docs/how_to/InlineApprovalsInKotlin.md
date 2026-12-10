@@ -2,7 +2,14 @@
 
 # How to use inline approvals in Kotlin
 
-<!-- toc --><!-- endToc -->
+<!-- toc -->
+## Contents
+
+  * [Problem](#problem)
+  * [Solution](#solution)
+  * [What happens on failure](#what-happens-on-failure)
+  * [Possible problems](#possible-problems)
+  * [See also](#see-also)<!-- endToc -->
 
 ## Problem
 My tests are written in Kotlin, and I want the expected result to sit inside the test, as a Kotlin string, instead of in a separate approved file.
