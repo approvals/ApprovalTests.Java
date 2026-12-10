@@ -34,6 +34,7 @@
 * Create [customized verify methods](how_to/CreateCustomizedVerifyMethods.md)
 * [verify a string or object](how_to/VerifyStringOrObject.md#top)
 * [Verify binary data](how_to/VerifyBinary.md#top)
+* [Verify HTML](how_to/VerifyHtml.md#top)
 * [Verify an exception's message](how_to/VerifyExceptions.md#top)
 * [Use Inline Approvals](how_to/InlineApprovals.md)
 * Use [@TestFactory](how_to/UseTestFactory.md)
