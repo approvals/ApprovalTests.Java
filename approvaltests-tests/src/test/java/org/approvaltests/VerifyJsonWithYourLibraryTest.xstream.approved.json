@@ -1,0 +1,8 @@
+{"org.approvaltests.VerifyJsonWithYourLibraryTest$Person": {
+  "name": "Max",
+  "age": 30,
+  "pets": [
+    "cat",
+    "dog"
+  ]
+}}

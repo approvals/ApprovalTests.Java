@@ -1,0 +1,5 @@
+{
+  "age" : 30,
+  "name" : "Max",
+  "pets" : [ "cat", "dog" ]
+}

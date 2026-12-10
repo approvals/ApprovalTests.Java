@@ -84,10 +84,10 @@ What you can do with ApprovalTests.Java, one row per feature.
 |---|---|---|
 | Verify | Verify Swing and AWT components | [`AwtApprovals.verify(Component)`](AwtApprovals.md#top) |
 | Verify | Verify an animated GIF of frames | [`AwtApprovals.verifySequence`](AwtApprovals.md#create-an-animated-gif) |
-| Verify | Verify JSON with Gson | `JsonApprovals` |
-| Verify | Verify JSON with Jackson 2 | `JsonJacksonApprovals` |
-| Verify | Verify JSON with Jackson 3 | `JsonJackson3Approvals` |
-| Verify | Verify JSON with XStream | `JsonXstreamApprovals` |
+| Verify | Verify JSON with Gson | [`JsonApprovals`](../how_to/VerifyJsonWithYourLibrary.md#gson) |
+| Verify | Verify JSON with Jackson 2 | [`JsonJacksonApprovals`](../how_to/VerifyJsonWithYourLibrary.md#jackson-2) |
+| Verify | Verify JSON with Jackson 3 | [`JsonJackson3Approvals`](../how_to/VerifyJsonWithYourLibrary.md#jackson-3) |
+| Verify | Verify JSON with XStream | [`JsonXstreamApprovals`](../how_to/VerifyJsonWithYourLibrary.md#xstream) |
 | Verify | Verify XML with XOM | [`XmlXomApprovals`](../how_to/VerifyXmlWithXom.md#top) |
 | Verify | Verify a JDBC `ResultSet` | [`SqlApprovals.verify`](../how_to/VerifyResultSet.md#top) |
 | Verify | Verify a Velocity template | [`VelocityApprovals`](../how_to/VerifyVelocityTemplate.md#top) |
