@@ -39,7 +39,7 @@ public class CheckedExceptionsTest
   {
     return getClasses(
         ClassUtils.getProjectRootPath() + "/..",
-        p -> p.contains("main"),
+        p -> p.contains("main") && !p.contains(".claude"),
         p1 -> p1.contains(".approvaltests.src.") || p1.contains(".approvaltests-util."));
   }
 }
