@@ -33,6 +33,7 @@
 * [disable automatic script downloads](how_to/DisableScriptDownloads.md)
 * Create [customized verify methods](how_to/CreateCustomizedVerifyMethods.md)
 * [Verify binary data](how_to/VerifyBinary.md#top)
+* [Verify an exception's message](how_to/VerifyExceptions.md#top)
 * [Use Inline Approvals](how_to/InlineApprovals.md)
 * Use [@TestFactory](how_to/UseTestFactory.md)
 

@@ -11,10 +11,10 @@ What you can do with ApprovalTests.Java, one row per feature.
 
 | Area | Feature | Java |
 |---|---|---|
-| Verify | Verify a string or object | [`Approvals.verify`](Verify.md#top) |
+| Verify | Verify a string or object | `Approvals.verify` |
 | Verify | Verify each item in a list | [`Approvals.verifyAll`](../how_to/TestAVarietyOfValues.md#top) |
 | Verify | Verify a map | `Approvals.verify(Map)` |
-| Verify | Verify an exception's message | `Approvals.verifyException` |
+| Verify | Verify an exception's message | [`Approvals.verifyException`](../how_to/VerifyExceptions.md#top) |
 | Verify | Verify a file | `Approvals.verify(File)` |
 | Verify | Verify every file in a directory | [`Approvals.verifyEachFileInDirectory`](../how_to/VerifyMultipleFiles.md#top) |
 | Verify | Verify JSON | `JsonApprovals.verifyJson` |
@@ -31,7 +31,7 @@ What you can do with ApprovalTests.Java, one row per feature.
 | Verify | Make your own objects verifiable | [`Verifiable`](../how_to/CreateCustomizedVerifyMethods.md#top) |
 | Verify | Write your own verify methods | [✅](../how_to/CreateCustomizedVerifyMethods.md#top) |
 | Combinations | Verify all combinations of inputs | [`CombinationApprovals.verifyAllCombinations`](CombinationApprovals.md#top) |
-| Combinations | Verify pairwise combinations | [`CombinationApprovals.verifyBestCoveringPairs`](../Features.md#940) |
+| Combinations | Verify pairwise combinations | `CombinationApprovals.verifyBestCoveringPairs` |
 | Combinations | Add headers and labels to combinations | `Labels` |
 | Inputs | Parse test inputs from the approved text | `ParseInput` |
 | Inline | Keep the approved text inside the test source | [`Options.inline`](../how_to/InlineApprovals.md#top) |
@@ -50,12 +50,12 @@ What you can do with ApprovalTests.Java, one row per feature.
 | Naming | Name files after the test | [✅](Naming.md#top) |
 | Naming | Add extra information to the file name | [`Options.forFile().withAdditionalInformation`](Naming.md#additional-naming-parameters) |
 | Naming | Name files for parameterized tests | [`Approvals.NAMES.withParameters`](../how_to/ParameterizedTest.md#top) |
-| Naming | Separate approved files per OS | [`Approvals.NAMES.asOsSpecificTest`](../how_to/UpdateFromNamerFactoryToOptions.md#os-specific-tests) |
+| Naming | Separate approved files per OS | `Approvals.NAMES.asOsSpecificTest` |
 | Naming | Separate approved files per machine | [`Approvals.NAMES.asMachineNameSpecificTest`](../how_to/MachineNameSpecificTest.md#top) |
-| Naming | Several approved files in one test | [`Approvals.NAMES.useMultipleFiles`](../how_to/UpdateFromNamerFactoryToOptions.md#multiple-files-in-one-test) |
+| Naming | Several approved files in one test | `Approvals.NAMES.useMultipleFiles` |
 | Naming | Name files with a template | `TemplatedCustomNamer` |
 | Naming | Use a custom namer | [`Options.forFile().withNamer`](Options.md#custom-namer) |
-| Naming | Put approved files in a subdirectory | [`ApprovalTestPackageSettings.USE_APPROVAL_SUBDIRECTORY`](../Features.md#using-subdirectories-for-approval-output-files) |
+| Naming | Put approved files in a subdirectory | [`ApprovalTestPackageSettings.USE_APPROVAL_SUBDIRECTORY`](../Configuration.md#package-level-settings) |
 | Naming | Put approved files in another base directory | [`ApprovalTestPackageSettings.APPROVAL_BASE_DIRECTORY`](../Configuration.md#alternative-base-directory-for-output-files) |
 | Reporters | Open a diff tool on failure | [`DiffReporter`](Reporters.md#top) |
 | Reporters | Use a specific diff tool | [`ReportWithBeyondCompare`, `ReportWithKdiff3`, ...](Reporters.md#supported-diff-tools) |
@@ -77,7 +77,7 @@ What you can do with ApprovalTests.Java, one row per feature.
 | Utilities | Assert against a file without a test namer | ❌ missing |
 | Utilities | Run tests in a fixed time zone | [`WithTimeZone`](../how_to/ConsistentTimeZones.md#top) |
 | Utilities | Customize how objects print | [`Printable`](../how_to/PrintableWrappers.md#top) |
-| Utilities | Test, commit, or revert (TCR) | [`TestCommitRevertTest`](../Features.md#test-commit-revert-tcr) |
+| Utilities | Test, commit, or revert (TCR) | `TestCommitRevertTest` |
 
 ## Java
 
