@@ -36,6 +36,7 @@
 * verify [a map](how_to/VerifyMap.md#top)
 * verify [an exception's message](how_to/VerifyExceptions.md#top)
 * verify [a file](how_to/VerifyFile.md#top)
+* [use a custom writer](how_to/UseCustomWriter.md#top)
 * verify [JSON](how_to/VerifyJson.md#top)
 * verify [XML](how_to/VerifyXml.md#top)
 * verify [HTML](how_to/VerifyHtml.md#top)

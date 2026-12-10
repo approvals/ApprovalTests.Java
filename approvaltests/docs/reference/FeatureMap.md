@@ -39,7 +39,7 @@ What you can do with ApprovalTests.Java, one row per feature.
 | Options | Configure a single verify call | [`Options`](Options.md#top) |
 | Options | Change the file extension | [`Options.forFile().withExtension`](Options.md#file-extensions) |
 | Options | Use a custom comparator | [`Options.withComparator`](Options.md#custom-comparators) |
-| Options | Use a custom writer | `Options.withWriter` |
+| Options | Use a custom writer | [`Options.withWriter`](../how_to/UseCustomWriter.md#top) |
 | Scrubbers | Remove changing data before comparing | [`Options.withScrubber`](../Scrubbers.md#top) |
 | Scrubbers | Scrub GUIDs | [`Scrubbers.scrubGuid`, `GuidScrubber`](../Scrubbers.md#guid-scrubbing) |
 | Scrubbers | Scrub dates | [`DateScrubber`](../Scrubbers.md#date-scrubbing) |
