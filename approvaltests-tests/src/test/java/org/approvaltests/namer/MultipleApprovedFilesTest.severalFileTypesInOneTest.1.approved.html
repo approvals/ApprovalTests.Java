@@ -1,0 +1,1 @@
+<p>Your order has shipped.</p>
