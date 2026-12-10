@@ -2,7 +2,13 @@
 
 # How to practice test && commit || revert (TCR)
 
-<!-- toc --><!-- endToc -->
+<!-- toc -->
+## Contents
+
+  * [Problem](#problem)
+  * [Solution](#solution)
+  * [Possible problems](#possible-problems)
+  * [See also](#see-also)<!-- endToc -->
 
 ## Problem
 
