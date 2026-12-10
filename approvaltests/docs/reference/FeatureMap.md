@@ -90,7 +90,7 @@ What you can do with ApprovalTests.Java, one row per feature.
 | Verify | Verify JSON with Jackson 3 | `JsonJackson3Approvals` |
 | Verify | Verify JSON with XStream | `JsonXstreamApprovals` |
 | Verify | Verify XML with XOM | `XmlXomApprovals` |
-| Verify | Verify a JDBC `ResultSet` | `SqlApprovals.verify` |
+| Verify | Verify a JDBC `ResultSet` | [`SqlApprovals.verify`](../how_to/VerifyResultSet.md#top) |
 | Verify | Verify a Velocity template | `VelocityApprovals` |
 | Inline | Inline approvals in Kotlin | `InlineKotlinReporter` |
 | Test frameworks | Works with JUnit 3, 4, 5, and TestNG | ✅ |
