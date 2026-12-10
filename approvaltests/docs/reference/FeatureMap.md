@@ -17,7 +17,7 @@ What you can do with ApprovalTests.Java, one row per feature.
 | Verify | Verify an exception's message | [`Approvals.verifyException`](../how_to/VerifyExceptions.md#top) |
 | Verify | Verify a file | `Approvals.verify(File)` |
 | Verify | Verify every file in a directory | [`Approvals.verifyEachFileInDirectory`](../how_to/VerifyMultipleFiles.md#top) |
-| Verify | Verify JSON | `JsonApprovals.verifyJson` |
+| Verify | Verify JSON | [`JsonApprovals.verifyJson`](../how_to/VerifyJson.md#top) |
 | Verify | Verify an object as JSON | [`JsonApprovals.verifyAsJson`](../how_to/ShowNullsInJson.md#top) |
 | Verify | Verify XML | [`Approvals.verifyXml`](../how_to/VerifyXml.md#top) |
 | Verify | Verify HTML | [`Approvals.verifyHtml`](../how_to/VerifyHtml.md#top) |
