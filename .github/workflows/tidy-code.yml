@@ -15,7 +15,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - uses: jdx/mise-action@v5.5.0
+      - uses: jdx/mise-action@v5.6.0
       - run: ./tidy_code.sh
       - name: Git Commit and Push
         uses: github-actions-x/commit@v2.9
