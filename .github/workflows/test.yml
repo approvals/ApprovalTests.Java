@@ -35,7 +35,7 @@ jobs:
       shell: bash
     - uses: jdx/mise-action@v5.6.1
     - name: Cache Maven dependencies
-      uses: actions/cache@v4
+      uses: actions/cache@v6
       with:
         path: ~/.m2/repository
         key: ${{ runner.os }}-maven-${{ matrix.java }}-${{ hashFiles('**/pom.xml') }}
