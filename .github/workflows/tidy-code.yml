@@ -18,7 +18,7 @@ jobs:
       - name: Set Java version for Error Prone (JDK 21)
         run: echo "zulu-21" > .java-version
         shell: bash
-      - uses: jdx/mise-action@v5.6.1
+      - uses: jdx/mise-action@v5.6.2
       - run: ./tidy_code.sh
       - name: Restore Java version
         run: git checkout -- .java-version

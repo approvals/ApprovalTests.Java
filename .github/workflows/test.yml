@@ -33,7 +33,7 @@ jobs:
     - name: Set Java version for matrix testing
       run: echo "zulu-${{ matrix.java }}" > .java-version
       shell: bash
-    - uses: jdx/mise-action@v5.6.1
+    - uses: jdx/mise-action@v5.6.2
     - name: Cache Maven dependencies
       uses: actions/cache@v6
       with:
