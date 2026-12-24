@@ -14,8 +14,8 @@ public class WithTimeZone implements AutoCloseable
 
   public WithTimeZone(String zoneId)
   {
-    tz = TimeZone.getDefault();
     defaultTimeZoneLock.lock();
+    tz = TimeZone.getDefault();
     TimeZone.setDefault(TimeZone.getTimeZone(zoneId));
   }
 
