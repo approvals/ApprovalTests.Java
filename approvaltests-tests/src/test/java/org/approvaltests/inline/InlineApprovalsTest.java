@@ -212,6 +212,37 @@ public class InlineApprovalsTest
     Approvals.verify(expected);
   }
 
+  @Test
+  void testWindowsLineEndingsAreConvertedToUnix()
+  {
+    assertReceivedFileTextHasUnixLineEndings("\r\n");
+  }
+
+  @Test
+  void testUnixLineEndingsArePreserved()
+  {
+    assertReceivedFileTextHasUnixLineEndings("\n");
+  }
+
+  private static void assertReceivedFileTextHasUnixLineEndings(String sourceLineEnding)
+  {
+    var source = """
+        public class MyTest
+        {
+          @Test
+          void testyMctest()
+          {
+            var expected = ""\"
+              old
+              ""\";
+            Approvals.verify("new", new Options().inline(expected));
+          }
+        }""";
+    String result = InlineJavaReporter
+        .createNewReceivedFileText(source.replace("\n", sourceLineEnding), "new\n", "testyMctest");
+    assertEquals(source.replace("old", "new"), result);
+  }
+
   // @formatter:off
   @Test
   void testSemiAutomaticWithPreviousApproved()
