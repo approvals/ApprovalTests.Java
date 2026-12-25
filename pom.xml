@@ -113,6 +113,7 @@
                     <skipXmlFormatting>true</skipXmlFormatting>
                     <skipJsonFormatting>true</skipJsonFormatting>
                     <configFile>${project.basedir}/../spun.xml</configFile>
+                    <lineEnding>LF</lineEnding>
                 </configuration>
             </plugin>
             <!-- formatter_plugin_end -->
