@@ -1,0 +1,47 @@
+name: Run tests on Mac (nightly)
+
+on:
+  schedule:
+    - cron: '23 7 * * *'
+  workflow_dispatch:
+
+jobs:
+  check-for-changes:
+    runs-on: ubuntu-latest
+    outputs:
+      already-passed: ${{ steps.marker.outputs.cache-hit }}
+    steps:
+    - name: Look for a previous successful run of this commit
+      id: marker
+      uses: actions/cache/restore@v6
+      with:
+        path: mac-tests-passed
+        key: mac-tests-passed-${{ github.sha }}
+        lookup-only: true
+
+  build:
+    needs: check-for-changes
+    if: github.event_name == 'workflow_dispatch' || needs.check-for-changes.outputs.already-passed != 'true'
+    strategy:
+      fail-fast: false
+      matrix:
+        java:
+            - '17'
+            - '21'
+            - '24'
+            - '25'
+            - '26'
+    uses: ./.github/workflows/build-and-test.yml
+    with:
+      os: macos
+      java: ${{ matrix.java }}
+
+  record-success:
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+    - run: touch mac-tests-passed
+    - uses: actions/cache/save@v6
+      with:
+        path: mac-tests-passed
+        key: mac-tests-passed-${{ github.sha }}

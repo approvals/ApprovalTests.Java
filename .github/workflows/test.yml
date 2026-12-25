@@ -12,7 +12,6 @@ concurrency:
 
 jobs:
   build:
-    runs-on: ${{ matrix.os }}-latest
     strategy:
       fail-fast: false
       matrix:
@@ -26,35 +25,15 @@ jobs:
         os: 
             - ubuntu
             - windows
-            - macos
+        include:
+            # Mac runners are scarce; test-mac-nightly.yml runs the other versions
+            - os: macos
+              java: '25'
+    uses: ./.github/workflows/build-and-test.yml
+    with:
+      os: ${{ matrix.os }}
+      java: ${{ matrix.java }}
 
-    steps:
-    - uses: actions/checkout@v7
-    - name: Set Java version for matrix testing
-      run: echo "zulu-${{ matrix.java }}" > .java-version
-      shell: bash
-    - uses: jdx/mise-action@v5.6.2
-    - name: Cache Maven dependencies
-      uses: actions/cache@v6
-      with:
-        path: ~/.m2/repository
-        key: ${{ runner.os }}-maven-${{ matrix.java }}-${{ hashFiles('**/pom.xml') }}
-        restore-keys: |
-          ${{ runner.os }}-maven-${{ matrix.java }}-
-          ${{ runner.os }}-maven-
-    - run: ./set_formatting_off.sh
-      shell: bash
-    - name: Build and Test
-      run: |
-        java -version
-        mvn --version
-        ./build_and_test
-    - name: Publish Test Report
-      uses: mikepenz/action-junit-report@v6
-      if: always()
-      with:
-        report_paths: '**/target/surefire-reports/*.xml'
-        detailed_summary: true
   auto-merge:
     needs: build
     runs-on: ubuntu-latest
